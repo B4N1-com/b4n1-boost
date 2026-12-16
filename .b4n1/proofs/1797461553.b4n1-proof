@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "project_hash": "5e8f9b2e9206b3e4d7b0e250ede1fcd7e96ca326820ddba42f29b82126694b5d",
+  "identity_hash": "Bani Montoya",
+  "device_dna": "local-dev",
+  "timestamp_utc": 1797461553,
+  "calendar_url": "https://alice.btc.calendar.opentimestamps.org",
+  "ots_receipt_b64": "AE9wZW5UaW1lc3RhbXBzAABQcm9vZgC/ieLohOiSlAEIXo+bLpIGs+TXsOJQ7eH81+lsoyaCDdukLym4ISZpS13wCG9gTz6PTNFICPAQgdCZNjI/yXYyjhGhhL+dbAjxIGxA8mmviTyN/GTZpBqx+UI5TkxhI99C5KLMXR0MgdRgCPAgUde0JYtA7yb5PdTyUnjMWfasH1/eLYTk3KKySqbqDkcI8QRrIxYx8AicsAOnzcsTXwCD3+MNLvkMji4taHR0cHM6Ly9hbGljZS5idGMuY2FsZW5kYXIub3BlbnRpbWVzdGFtcHMub3Jn",
+  "status": "CalendarPending"
+}

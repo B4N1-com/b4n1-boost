@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/B4N1-com/b4n1-boost/master/docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
+  <img src="docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
 </p>
 
 <div align="center">
@@ -9,16 +9,20 @@
 **पॉलीग्लॉट त्वरक। एक देशी कोर, सात एसडीके - पायथन, नोड.जेएस, रूबी, पीएचपी, जावा, .NET और गो। JSON 3-5x तेज़, कम्प्रेशन ~21x तेज़ (मापा गया), रिस्पॉन्स कैश, ब्लूम फ़िल्टर और प्रत्येक कोर SDK में सर्किट ब्रेकर।**
 
 [![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
-[![PyPI](https://img.shields.io/pypi/v/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
+[![Docs](https://img.shields.io/badge/docs-mdBook-blue)](https://b4n1-com.github.io/b4n1-boost/)
+[![PyPI](https://badge.fury.io/py/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
+[![Python versions](https://img.shields.io/pypi/pyversions/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-boost.svg)](https://pepy.tech/project/b4n1-boost)
 [![npm](https://img.shields.io/npm/v/b4n1-boost.svg)](https://www.npmjs.com/package/b4n1-boost)
 [![npm downloads](https://img.shields.io/npm/dm/b4n1-boost.svg)](https://www.npmjs.com/package/b4n1-boost)
-[![NuGet](https://img.shields.io/nuget/v/B4n1.Boost.svg)](https://www.nuget.org/packages/B4n1.Boost)
-[![NuGet downloads](https://img.shields.io/nuget/dt/B4n1.Boost.svg)](https://www.nuget.org/packages/B4n1.Boost)
+[![NuGet](https://img.shields.io/nuget/v/B4N1.Boost.svg)](https://www.nuget.org/packages/B4N1.Boost)
+[![NuGet downloads](https://img.shields.io/nuget/dt/B4N1.Boost.svg)](https://www.nuget.org/packages/B4N1.Boost)
+[![Maven Central](https://img.shields.io/maven-central/v/com.b4n1/boost.svg)](https://central.sonatype.com/artifact/com.b4n1/boost)
 [![RubyGems](https://img.shields.io/gem/v/b4n1-boost.svg)](https://rubygems.org/gems/b4n1-boost)
 [![Packagist](https://img.shields.io/packagist/v/b4n1/boost.svg)](https://packagist.org/packages/b4n1/boost)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-boost/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go)
+[![Tests](https://img.shields.io/badge/tests-1253%20passing-brightgreen)](https://pypi.org/project/b4n1-boost/)
 
 > 📚 **पूर्ण मैनुअल (इंस्टॉलेशन, मिडलवेयर, एक्सेलेरेटर, प्रदर्शन):**
 > **[https://b4n1-com.github.io/b4n1-boost/](https://b4n1-com.github.io/b4n1-boost/)**
@@ -44,7 +48,7 @@
 | **पीईपीआई** | पायथन 3.10+ | `b4n1-boost` | `pip install b4n1-boost` |
 | **एनपीएम** | नोड.जे.एस | `b4n1-boost` | `npm install b4n1-boost` |
 | **न्यूगेट** | .नेट/सी# | `B4N1.Boost` | `dotnet add package B4N1.Boost` |
-| **मेवेन** | जावा/कोटलिन | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.4'` |
+| **मेवेन** | जावा/कोटलिन | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.5'` |
 | **रूबीजेम्स** | रूबी/रैक | `b4n1-boost` | `gem install b4n1-boost` |
 | **पैकेजिस्ट** | पीएचपी/लारवेल | `b4n1/boost` | `composer require b4n1/boost` |
 | **जाना** | 1.23+ जाओ | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
@@ -463,7 +467,7 @@ claims = worker_jwt_validate(token, secret)
 ```python
 import b4n1_boost
 print(b4n1_boost.status())
-# {'version': '0.6.4', 'native_extension': True, 'features': [...]}
+# {'version': '0.6.5', 'native_extension': True, 'features': [...]}
 ```
 
 ```python

@@ -28,6 +28,8 @@ try:
         py_decompress_zstd,
         py_canonicalize_direct,
         py_json_validate,
+        py_validate_batch,
+        py_hash_batch,
     )
 
     _NATIVE = True
@@ -42,6 +44,8 @@ except ImportError:  # pragma: no cover - exercised only in source checkouts
     py_decompress_zstd = None  # type: ignore[assignment]
     py_canonicalize_direct = None  # type: ignore[assignment]
     py_json_validate = None  # type: ignore[assignment]
+    py_validate_batch = None  # type: ignore[assignment]
+    py_hash_batch = None  # type: ignore[assignment]
     _NATIVE = False
 
 
@@ -227,6 +231,41 @@ def batch_validate(texts: list[str]) -> list[bool]:
     Returns a list of booleans, one per input string.
     """
     return [validate_json(t) for t in texts]
+
+
+def validate_batch(texts: list[str]) -> list[bool]:
+    """Fase 1 (Cero-perdidas): valida N documentos en UNA sola frontera FFI.
+
+    Mismo veredicto que ``[validate_json(t) for t in texts]``; el lote existe
+    porque cada cruce Python->Rust cuesta ~1-2 us POR LLAMADA y con N grande
+    ese peaje es el coste. Sin extension, cae al bucle de siempre.
+    """
+    if _NATIVE and py_validate_batch is not None:
+        return py_validate_batch(texts)
+    return [validate_json(t) for t in texts]
+
+
+def _hash_one(obj: Any) -> str:
+    """FNV-1a 64 del JSON canónico: el MISMO valor que el camino nativo.
+
+    Clave de dedup/cache, NO criptográfica. La paridad con Rust está testeada.
+    """
+    raw = canonicalize_json(obj).encode("utf-8")
+    h = 0xCBF29CE484222325
+    for b in raw:
+        h = ((h ^ b) * 0x100000001B3) & 0xFFFFFFFFFFFFFFFF
+    return f"{h:016x}"
+
+
+def hash_batch(items: list[Any]) -> list[str]:
+    """Fase 1 (Cero-perdidas): clave estable por item en UNA frontera FFI.
+
+    JSON canónico (claves ordenadas) + FNV-1a 64 = el nombre de dedup/cache de
+    cada documento. Es lo que se hashea para deduplicar, no una firma.
+    """
+    if _NATIVE and py_hash_batch is not None:
+        return py_hash_batch(items)
+    return [_hash_one(i) for i in items]
 
 
 # ── Compression helpers ──────────────────────────────────────────────────

@@ -1,7 +1,5 @@
 # b4n1-boost
 
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../../LICENSE)
-
 **The Python Accelerator.** Native middleware for Django, FastAPI and Flask — JSON 10x faster, compression 28x faster.
 
 b4n1-boost ships as a precompiled native extension, so there is nothing to compile on your machine. Drop it into an existing project and the hot paths — serialization, compression, static assets — run in native code while your application code stays exactly the same.

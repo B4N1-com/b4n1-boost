@@ -60,6 +60,8 @@ from b4n1_boost.middleware import (
     batch_dumps_direct,
     batch_loads,
     batch_validate,
+    validate_batch,
+    hash_batch,
 )
 
 from b4n1_boost.advanced import (
@@ -429,7 +431,7 @@ def run_benchmarks(iterations: Optional[int] = None) -> dict:
     return {"status": "pure-python-fallback", "native": False}
 
 
-__version__ = "0.6.4"
+__version__ = "0.6.5"
 
 
 # ── Batch JSON API ─────────────────────────────────────────────────────
@@ -705,6 +707,8 @@ __all__ = [
     "batch_dumps_direct",
     "batch_loads",
     "batch_validate",
+    "validate_batch",
+    "hash_batch",
     # Worker thread API
     "worker_compress",
     "worker_decompress",

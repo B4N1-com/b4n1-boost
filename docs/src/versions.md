@@ -2,7 +2,19 @@
 
 Notable changes per release. Every entry says what changed for you, and a
 version you install is the same version on every channel. The current release
-is **0.6.5**.
+is **0.6.8**.
+
+## [0.6.8]
+
+Version alignment across the seven packages.
+
+## [0.6.7]
+
+SDK sync and rebuilt native packages.
+
+## [0.6.6]
+
+Version alignment across the seven packages.
 
 ## [0.6.5]
 

@@ -4,17 +4,18 @@
 <dependency>
   <groupId>com.b4n1</groupId>
   <artifactId>boost</artifactId>
-  <version>0.4.7</version>
+  <version>0.6.4</version>
 </dependency>
 ```
 
 Gradle:
 
 ```groovy
-implementation 'com.b4n1:boost:0.4.7'
+implementation 'com.b4n1:boost:0.6.4'
 ```
 
-Published on Maven Central as **`com.b4n1:boost`**.
+Published on Maven Central as **`com.b4n1:boost`** (0.6.4 is the latest published
+there; 0.6.8 is pending publication on Maven Central).
 
 ## Platform support
 

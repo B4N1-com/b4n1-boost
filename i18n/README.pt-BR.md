@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
+  <img src="https://raw.githubusercontent.com/B4N1-com/b4n1-boost/master/docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
 </p>
 
 <div align="center">
 
-#📦 b4n1-boost
+# 📦 b4n1-boost
 
-**O acelerador poliglota. Um núcleo nativo, sete SDKs — Python, Node.js, Ruby, PHP, Java, .NET e Go. JSON 3 a 5x mais rápido, compactação ~21x mais rápida (medida), cache de resposta, filtro Bloom e disjuntor em todos os SDKs principais.**
+[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
 
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+**O acelerador poliglota. Um núcleo nativo, sete SDKs — Python, Node.js, Ruby, PHP, Java, .NET e Go. JSON 3 a 5x mais rápida, compressão ~21x mais rápida (medida), cache de resposta, filtro Bloom e disjuntor em cada núcleo SDK.**
+
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-boost.svg)](https://pepy.tech/project/b4n1-boost)
@@ -20,12 +22,14 @@
 [![Packagist](https://img.shields.io/packagist/v/b4n1/boost.svg)](https://packagist.org/packages/b4n1/boost)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-boost/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go)
 
-> 📚 **Manual completo (instalação, middleware, aceleradores, desempenho):**
+**SDK idiomas:** Python · JavaScript · Java · C# · Ruby · PHP · Go · [b4n1idioma](https://b4n1.com/en/products/lang/) — wrappers finos sobre um núcleo nativo, mais b4n1lang, nossa própria linguagem compilada para chamar B4N1 capacidades diretamente.
+
+> 📚 **Manual completo (instalação, middleware, aceleradores, performance):**
 > **[https://b4n1-com.github.io/b4n1-boost/](https://b4n1-com.github.io/b4n1-boost/)**
 
 </div>
 
-## 🖥 Suporte à plataforma
+## 🖥 Suporte de plataforma
 
 | Plataforma | Arquiteturas |
 |----------|---------------|
@@ -43,43 +47,43 @@
 |----------|----------|---------|---------|
 | **PyPI** | Python 3.10+ | `b4n1-boost` | `pip install b4n1-boost` |
 | **npm** | Node.js | `b4n1-boost` | `npm install b4n1-boost` |
-| **NuGet** | .NET/C# | `B4N1.Boost` | `dotnet add package B4N1.Boost` |
-| **Maven** | Java/Kotlin | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.8'` |
-| **RubyGems** | Rubi / Rack | `b4n1-boost` | `gem install b4n1-boost` |
-| **Embalador** | PHP/Laravel | `b4n1/boost` | `composer require b4n1/boost` |
-| **Ir** | Vá para 1,23+ | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
+| **NuGet** | .NET / C# | `B4N1.Boost` | `dotnet add package B4N1.Boost` |
+| **Maven** | Java / Kotlin | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.4'` (0.6.8 pendente em Maven Central) |
+| **RubyGems** | Ruby / Rack | `b4n1-boost` | `gem install b4n1-boost` |
+| **Packagist** | PHP / Laravel | `b4n1/boost` | `composer require b4n1/boost` |
+| **Go** | Go 1.23+ | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
 
 Todos os sete pacotes enviam o **mesmo núcleo nativo** (pré-compilado, sem compilador
-necessário). A roda Python também inclui o conjunto de middleware HTTP e
-os pacotes Ruby/PHP/Go agrupam a biblioteca nativa para sua plataforma.
+necessário). O Python roda também agrupa o HTTP conjunto de middleware e
+o Ruby/PHP/Go pacotes agrupam a biblioteca nativa para sua plataforma.
 
 ---
 
-**Idiomas:** [العربية](i18n/README.ar.md) · [Alemão](i18n/README.de.md) · [Espanhol](i18n/README.es.md) · [Francês](i18n/README.fr.md) · [हिन्दी](i18n/README.hi.md) · [Italiano](i18n/README.it.md) · [日本語](i18n/README.ja.md) · [한국어](i18n/README.ko.md) · [Português (BR)](i18n/README.pt-BR.md) · [Русский](i18n/README.ru.md) · [中文](i18n/README.zh-CN.md)
+**Idiomas:** [العربية](README.ar.md) · [Alemão](README.de.md) · [Espanhol](README.es.md) · [Francês](README.fr.md) · [हिन्दी](README.hi.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [中文](README.zh-CN.md)
 
-## 🧩 O que cada SDK oferece
+## 🧩 O que cada SDK te dá
 
-| Capacidade | Pitão | Node.js | Java/Kotlin | .LÍQUIDO | Rubi | PHP | Ir |
+| Capacidade | Python | Node.js | Java / Kotlin | .NET | Ruby | PHP | Go |
 |---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | Cache de resposta (LRU + TTL) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Filtro de flor | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Disjuntor | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Compressão Gzip/Zstd | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Minificação de HTML | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Validação JSON | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Middleware HTTP (compactação, ETag, CORS, limite de taxa, cabeçalhos de segurança, descompactação, verificação de integridade) | ✅ | Expressar | — | ASP.NET | Prateleira | Laravel | — |
+| JSON validação | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| HTTP middleware (compactação, ETag, CORS, limite de taxa, cabeçalhos de segurança, descompactação, verificação de integridade) | ✅ | Expressar | — | ASP.NET | Rack | Laravel | — |
 | Descompressão Zstd | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Tarefas em segundo plano (sem Redis, sem Celery) | ✅ | ✅ | ✅ | ✅ | — | — | — |
 | Compressão Brotli | ✅ | — | — | — | — | — | — |
 | Minificação (CSS/JS) + HTML→Markdown | ✅ | — | — | — | — | — | — |
 | Validação JWT | ✅ | — | — | — | — | — | — |
-| Mecanismo JSON 3.1-5.0x mais rápido | ✅ | — | — | — | — | — | — |
-| Aceleradores Django ORM / DRF / SQLAlchemy | ✅ | — | — | — | — | — | — |
+| JSON motor 3,1-5,0x mais rápido | ✅ | — | — | — | — | — | — |
+| Django Aceleradores ORM/DRF/SQLAlchemy | ✅ | — | — | — | — | — | — |
 
-A compactação + minificação + núcleo JSON é ** a mesma chamada nativa em todos
+A compressão + minificação + JSON core é a **mesma chamada nativa em todos
 sete idiomas** (um C-ABI, testado em contrato por idioma). O cache, florescer
-filtro e disjuntor são testados em contrato em Python, Node.js, Java e
-.LÍQUIDO; seus wrappers Ruby, PHP e Go estão no roteiro.
+filtro, disjuntor e descompressão zstd são testados em contrato em todos
+SDK, Ruby, PHP e Go incluído - mesmo núcleo, mesmo comportamento testado de forma observável.
 
 ---
 
@@ -87,15 +91,15 @@ filtro e disjuntor são testados em contrato em Python, Node.js, Java e
 
 | Componente | Métrica | versus stdlib |
 |---|---|---|
-| **Despejos JSON** (mecanismo nativo) | 3,1-5,0x mais rápido que stdlib `json` | Superfície Python, medida em 21/10/2026 |
+| **JSON dumps** (mecanismo nativo) | 3,1-5,0x mais rápido que stdlib `json` | Python superfície, medida em 21/10/2026 |
 | **Gzip** (nativo) | ~ 1,0x vs stdlib gzip nível 6 | Cargas úteis de 1 MB (o gzip nativo é de nível 4) |
 | **Zstd** (nativo) | ~21x mais rápido (nível 1 vs gzip 4) | Cargas úteis de 1 MB |
 | **Brotli** (nativo) | Melhor proporção, ~ 1,6x MAIS LENTA que gzip | Cargas úteis de 1 MB |
 | **Serializador DRF** | ainda não foi medido | conjunto de consultas → JSON |
 | **Django ORM** | CÓPIA PostgreSQL | inserção em massa nativa |
 | **Tamanho da roda** | ~ 1,4 MB | nativo, nenhum compilador necessário |
-| **Não-GIL pronto** | Pitão 3.13+ | Suporte para threading grátis |
-| **Testes** | 1253 passagem | Core 346 + Python 907, mais o conjunto de contratos SDK ×7 |
+| **Não-GIL pronto** | Python 3.13+ | Suporte para threading gratuito |
+| **Testes** | 1253 passagem | Núcleo 346 + Python 907, mais o SDK conjunto de contratos ×7 |
 
 ---
 
@@ -138,7 +142,7 @@ const breaker = new CircuitBreaker(5, 2, 30);               // threshold, succes
 if (!breaker.allows()) return fallback();
 ```
 
-**.LÍQUIDO**
+**.NET**
 ```csharp
 using B4N1.Boost;
 
@@ -152,7 +156,7 @@ var breaker = new NativeCircuitBreaker(5, 2, 30);
 if (!breaker.Allows) return Fallback();
 ```
 
-**Java/Kotlin**
+**Java / Kotlin**
 ```java
 import com.b4n1.boost.NativeResponseCache;
 
@@ -161,7 +165,7 @@ try (NativeResponseCache cache = new NativeResponseCache(8)) {
 }
 ```
 
-**Píton**
+**Python**
 ```python
 from b4n1_boost import ResponseCache
 
@@ -169,7 +173,7 @@ cache = ResponseCache(1024, 60)                   # capacity, default TTL (s)
 cache.set("user:1", b'{"id":1}', [], 200)         # key, body, headers, status
 ```
 
-### Mecanismo de compressão
+### Motor de compressão
 
 **Node.js**
 ```javascript
@@ -180,17 +184,17 @@ const back = boost.decompressZstd(zstd);
 const min  = boost.minifyHtml(html);
 ```
 
-**.LÍQUIDO**
+**.NET**
 ```csharp
 var zstd = NativeBoost.CompressZstd(payload);
 ```
 
-**Java/Kotlin**
+**Java / Kotlin**
 ```java
 byte[] zstd = Boost.compressZstd(data, 3);
 ```
 
-**Rubi**
+**Ruby**
 ```ruby
 require 'boost'
 
@@ -208,7 +212,7 @@ $min  = Boost::minifyHtml($html);
 $ok   = Boost::isJsonValid($body);
 ```
 
-**Ir**
+**Go**
 ```go
 import boost "github.com/B4N1-com/b4n1-boost/sdks/go"
 
@@ -217,7 +221,7 @@ min := boost.MinifyHTML(html)
 ok := boost.IsJSONValid(body)
 ```
 
-### Middleware Express/ASP.NET
+### Middleware expresso/ASP.NET
 
 ```javascript
 const express = require('express');
@@ -230,9 +234,9 @@ app.use(boostMiddleware({ minifyHtml: true, gzipLevel: 4 }));
 
 ---
 
-## 🐍 Suíte Python (middleware + aceleradores)
+## 🐍 Python suíte (middleware + aceleradores)
 
-O pacote Python é o mais completo: tudo acima, mais o HTTP
+O Python pacote é o mais completo: tudo acima, mais o HTTP
 suíte de middleware e aceleradores de framework.
 
 ```bash
@@ -241,7 +245,7 @@ pip install b4n1-boost
 
 Rodas nativas pré-compiladas para Linux (x86_64 + aarch64), macOS (x86_64 + Apple Silicon) e Windows (x86_64). Não é necessário compilador.
 
-**Versões Python suportadas:** 3.10, 3.11, 3.12, 3.13
+** Suportado Python versões:** 3.10, 3.11, 3.12, 3.13
 
 ### Django
 ```python
@@ -260,7 +264,7 @@ app = FastAPI()
 b4n1_boost.install_fastapi(app)
 ```
 
-### Frasco
+### Flask
 ```python
 from flask import Flask
 import b4n1_boost
@@ -287,7 +291,7 @@ report = b4n1_boost.boost_all()
 
 ## 🔧 Recursos
 
-### Serialização JSON (3,1-5,0x mais rápida que stdlib `json`)
+### JSON Serialização (3,1-5,0x mais rápida que stdlib `json`)
 ```python
 from b4n1_boost import NativeJson, canonicalize_json, validate_json
 
@@ -333,7 +337,7 @@ from b4n1_boost.middleware import FastAPIBoostCompressionMiddleware
 app.add_middleware(FastAPIBoostCompressionMiddleware)
 ```
 
-### ETag / Cache 304
+### Cache ETag/304
 ```python
 from b4n1_boost.middleware import ETagMiddleware
 app.wsgi_app = ETagMiddleware(app.wsgi_app)
@@ -358,12 +362,41 @@ from b4n1_boost.middleware import CORSMiddleware
 app.wsgi_app = CORSMiddleware(app.wsgi_app, allow_origins=["https://example.com"])
 ```
 
-### Exame de saúde
+### Verificação de saúde
 ```python
 from b4n1_boost.middleware import HealthCheckMiddleware
 app.wsgi_app = HealthCheckMiddleware(app.wsgi_app, path="/health")
 # GET /health → 200 {"status": "ok"}
 ```
+
+### Compressão WebSocket (RFC 7692 permessage-deflate)
+```python
+from b4n1_boost import WebSocketCompressionMiddleware
+
+# ASGI (FastAPI / Starlette): wrap the app
+app = WebSocketCompressionMiddleware(app, enabled=True)
+```
+Compacta texto e quadros binários acima de um limite, somente quando o cliente
+ofertas `permessage-deflate`. Honras `server_max_window_bits` e
+`server_no_context_takeover`; nunca comprime frames de controle (close/ping/pong)
+e nunca toca em molduras pequenas. Se a compactação falhar, a mensagem será entregue
+cru em vez de cair. Alternar com `B4N1_BOOST_WS=false`.
+
+### Métricas (Prometheus/OpenTelemetry)
+```python
+from b4n1_boost import MetricsExporter
+from b4n1_boost.middleware import metrics
+
+exporter = MetricsExporter(metrics)          # or MetricsExporter(metrics, "otel")
+app.wsgi_app = exporter.wsgi_app(environ)    # mount at /metrics
+# ASGI: app.mount("/metrics", exporter.asgi_app)
+```
+`GET /metrics` retorna o formato de texto do Prometheus; `GET /metrics?format=otel`
+retorna um JSON instantâneo. Expõe `total_compressions`, `total_bytes_in`,
+`total_bytes_out`, `compression_ratio`, `space_saved_pct` e
+`compressions_by_algorithm{algorithm=...}`. O conjunto de etiquetas está fechado — um
+algoritmo inesperado se dobra em `other`, então o tráfego não pode aumentar a série
+contar.
 
 ### Camada de Cache
 ```python
@@ -374,7 +407,7 @@ cache.set("/users", b'{"ok":true}', [], 200)
 body, headers, status = cache.get("/users")
 ```
 
-### Acelerador Django ORM
+### Django Acelerador ORM
 ```python
 from b4n1_boost.django_accelerator import bulk_insert_native, FastModelMixin
 
@@ -484,13 +517,13 @@ report = b4n1_boost.run_benchmarks(iterations=100_000)
 - PyPI: https://pypi.org/project/b4n1-boost
 - npm: https://www.npmjs.com/package/b4n1-boost
 - NuGet: https://www.nuget.org/packages/B4N1.Boost
--Maven Central: https://central.sonatype.com/artifact/com.b4n1/boost
+- Maven Central: https://central.sonatype.com/artifact/com.b4n1/boost
 - RubyGems: https://rubygems.org/gems/b4n1-boost
-- Embalador: https://packagist.org/packages/b4n1/boost
-- Ir: https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go
+- Packagist: https://packagist.org/packages/b4n1/boost
+- Go: https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go
 - Repositório: https://github.com/B4N1-com/b4n1-boost
 - Licenciamento: https://b4n1.com/licensing ou `b4n1@b4n1.com`
-- Registro de alterações: [docs/src/versions.md](docs/src/versions.md)
+- Histórico de lançamento: [docs/src/versions.md](../docs/src/versions.md)
 
 ---
 
@@ -502,8 +535,9 @@ report = b4n1_boost.run_benchmarks(iterations=100_000)
 - **Licença comercial** necessária para organizações >= **US$ 100 mil**, agências governamentais e licitações públicas.
 - Após **Data de alteração** (4 anos) → **Licença Apache 2.0**.
 
-Consulte [LICENÇA](LICENSE) para texto completo.
+Consulte [LICENÇA](../LICENSE) para texto completo.
 
 ---
 
-_b4n1-boost: O acelerador poliglota. Um núcleo nativo, sete SDKs. JSON 3 a 5x mais rápido. Compressão ~21x mais rápida que o nível 4 do gzip. Middleware transparente. Construído com ❤️ por B4N1._
+_b4n1-boost: O acelerador poliglota. Um núcleo nativo, sete SDKs. JSON 3-5x mais rápido. Compressão ~21x mais rápida que o nível 4 do gzip. Middleware transparente. Construído com ❤️ por B4N1._
+

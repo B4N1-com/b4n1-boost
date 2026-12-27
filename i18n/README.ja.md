@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
+  <img src="https://raw.githubusercontent.com/B4N1-com/b4n1-boost/master/docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
 </p>
 
 <div align="center">
 
-#📦 b4n1-boost
+# 📦 b4n1-boost
 
-**ポリグロット アクセラレータ。 1 つのネイティブ コア、7 つの SDK (Python、Node.js、Ruby、PHP、Java、.NET、Go)。 JSON は 3 ～ 5 倍高速、圧縮は最大 21 倍高速 (測定値)、すべてのコア SDK に応答キャッシュ、ブルーム フィルター、サーキット ブレーカーが搭載されています。**
+[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
 
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+**ポリグロット アクセラレータ。 1 つのネイティブ コア、7 つの SDK — Python、 Node.js、 Ruby、 PHP、 Java、 .NET そして Go。 JSON 3 ～ 5 倍高速、圧縮 ~21 倍高速 (測定値)、すべてのコアに応答キャッシュ、ブルーム フィルター、サーキット ブレーカーを搭載 SDK.**
+
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-boost.svg)](https://pepy.tech/project/b4n1-boost)
@@ -19,6 +21,8 @@
 [![RubyGems](https://img.shields.io/gem/v/b4n1-boost.svg)](https://rubygems.org/gems/b4n1-boost)
 [![Packagist](https://img.shields.io/packagist/v/b4n1/boost.svg)](https://packagist.org/packages/b4n1/boost)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-boost/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go)
+
+**SDK 言語:** Python · JavaScript · Java · C# · Ruby · PHP · Go · [b4n1ラング](https://b4n1.com/en/products/lang/) — 1 つのネイティブ コア上の薄いラッパー、さらに b4n1lang、呼び出し用の独自のコンパイル言語 B4N1 能力を直接的に。
 
 > 📚 **完全なマニュアル (インストール、ミドルウェア、アクセラレータ、パフォーマンス):**
 > **[https://b4n1-com.github.io/b4n1-boost/](https://b4n1-com.github.io/b4n1-boost/)**
@@ -41,45 +45,45 @@
 
 | レジストリ | 言語 | パッケージ | 指示 |
 |----------|----------|---------|---------|
-| **PyPI** | Python 3.10以降 | `b4n1-boost` | `pip install b4n1-boost` |
+| **PyPI** | Python 3.10+ | `b4n1-boost` | `pip install b4n1-boost` |
 | **npm** | Node.js | `b4n1-boost` | `npm install b4n1-boost` |
 | **NuGet** | .NET / C# | `B4N1.Boost` | `dotnet add package B4N1.Boost` |
-| **メイブン** | Java / コトリン | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.8'` |
-| **ルビージェム** | ルビー / ラック | `b4n1-boost` | `gem install b4n1-boost` |
-| **パッケージニスト** | PHP / ララベル | `b4n1/boost` | `composer require b4n1/boost` |
-| **行く** | ゴー 1.23+ | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
+| **Maven** | Java / Kotlin | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.4'` (0.6.8 は保留中 Maven 中央） |
+| **RubyGems** | Ruby / Rack | `b4n1-boost` | `gem install b4n1-boost` |
+| **Packagist** | PHP / Laravel | `b4n1/boost` | `composer require b4n1/boost` |
+| **Go** | Go 1.23+ | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
 
-7 つのパッケージはすべて **同じネイティブ コア** (プリコンパイル済み、コンパイラなし) を同梱しています。
-必要です）。 Python ホイールにはさらに HTTP ミドルウェア スイートがバンドルされており、
-Ruby/PHP/Go パッケージには、プラットフォームのネイティブ ライブラリがバンドルされています。
+7 つのパッケージはすべて **同じネイティブ コア** (プリコンパイル済み、コンパイラーなし) を同梱しています。
+必要です）。の Python ホイールはさらにバンドルします HTTP ミドルウェアスイート、および
+の Ruby/PHP/Go パッケージには、プラットフォームのネイティブ ライブラリがバンドルされています。
 
 ---
 
-**言語:** [العربية](i18n/README.ar.md) · [ドイツ語]](i18n/README.de.md) · [スペイン語](i18n/README.es.md) ・【フランセ】](i18n/README.fr.md) · [हिन्दी]](i18n/README.hi.md) ・【イタリア語】](i18n/README.it.md) · [日本語](i18n/README.ja.md) · [한국어]](i18n/README.ko.md) · [ポルトガル語 (BR)](i18n/README.pt-BR.md) · [Русский]](i18n/README.ru.md) · [中文](i18n/README.zh-CN.md)
+**言語:** [العربية](README.ar.md) · [ドイツ語]](README.de.md) · [スペイン語](README.es.md) ・【フランセ】](README.fr.md) · [हिन्दी]](README.hi.md) ・【イタリア語】](README.it.md) · [日本語](README.ja.md) · [한국어]](README.ko.md) · [ポルトガル語 (BR)](README.pt-BR.md) · [Русский]](README.ru.md) · [中文](README.zh-CN.md)
 
-## 🧩 各 SDK が提供するもの
+## 🧩それぞれ何 SDK あなたに与えます
 
-| 能力 | パイソン | Node.js | Java / コトリン | 。ネット | ルビー | PHP | 行く |
+| 能力 | Python | Node.js | Java / Kotlin | .NET | Ruby | PHP | Go |
 |---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | レスポンスキャッシュ(LRU+TTL) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ブルームフィルター | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | サーキットブレーカー | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Gzip / Zstd 圧縮 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | HTML の縮小 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| JSON検証 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| HTTP ミドルウェア (圧縮、ETag、CORS、レート制限、セキュリティ ヘッダー、解凍、ヘルス チェック) | ✅ | 急行 | — | ASP.NET | ラック | ララベル | — |
+| JSON 検証 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| HTTP ミドルウェア (圧縮、ETag、CORS、レート制限、セキュリティ ヘッダー、解凍、ヘルス チェック) | ✅ | 急行 | — | ASP.NET | Rack | Laravel | — |
 | Zstd解凍 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | バックグラウンド タスク (Redis、Celery なし) | ✅ | ✅ | ✅ | ✅ | — | — | — |
 | ブロトリ圧縮 | ✅ | — | — | — | — | — | — |
 | 縮小化(CSS/JS)+HTML→Markdown | ✅ | — | — | — | — | — | — |
 | JWTの検証 | ✅ | — | — | — | — | — | — |
-| JSON エンジンが 3.1 ～ 5.0 倍高速化 | ✅ | — | — | — | — | — | — |
+| JSON エンジン 3.1 ～ 5.0 倍高速 | ✅ | — | — | — | — | — | — |
 | Django ORM / DRF / SQLAlchemy アクセラレータ | ✅ | — | — | — | — | — | — |
 
-圧縮 + 縮小 + JSON コアは ** すべて同じネイティブ呼び出しです
+圧縮 + 縮小 + JSON コアは **すべて同じネイティブ呼び出しです
 7 つの言語** (1 つの C-ABI、言語ごとに契約テスト済み)。キャッシュ、ブルーム
-フィルターとサーキット ブレーカーは、Python、Node.js、Java で契約テストされており、
-。ネット;彼らの Ruby、PHP、Go ラッパーはロードマップに載っています。
+フィルター、サーキットブレーカー、zstd 解凍はすべての機関で契約テストされています。
+SDK、 Ruby、 PHP そして Go 含まれています — 同じコア、同じ観察可能なテスト済みの動作。
 
 ---
 
@@ -87,15 +91,15 @@ Ruby/PHP/Go パッケージには、プラットフォームのネイティブ �
 
 | 成分 | メトリック | 対標準ライブラリ |
 |---|---|---|
-| **JSON ダンプ** (ネイティブ エンジン) | stdlib よりも 3.1 ～ 5.0 倍高速 `json` | Python 表面、2026 年 10 月 21 日に測定 |
+| **JSON ダンプ** (ネイティブ エンジン) | stdlib よりも 3.1 ～ 5.0 倍高速 `json` | Python 表面、2026-10-21 に測定 |
 | **Gzip** (ネイティブ) | ~1.0x 対 stdlib gzip レベル 6 | 1MB ペイロード (ネイティブ gzip はレベル 4) |
 | **Zstd** (ネイティブ) | ~21 倍高速 (レベル 1 対 gzip 4) | 1MBのペイロード |
 | **ブロトリ** (ネイティブ) | 最適な比率、gzip よりも最大 1.6 倍遅い | 1MBのペイロード |
 | **DRF シリアライザ** | まだ測定されていません | クエリセット → JSON |
-| **ジャンゴ ORM** | PostgreSQLのコピー | 一括挿入ネイティブ |
+| **Django ORM** | PostgreSQLのコピー | 一括挿入ネイティブ |
 | **ホイールサイズ** | ～1.4MB | ネイティブなのでコンパイラは不要 |
 | **GIL なし対応** | Python 3.13+ | フリースレッドのサポート |
-| **テスト** | 1253 合格 | Core 346 + Python 907、および SDK コントラクト スイート × 7 |
+| **テスト** | 1253 合格 | コア346+ Python 907に加えて、 SDK コントラクトスイート×7 |
 
 ---
 
@@ -110,8 +114,8 @@ b4n1-boost docs --list   # the manual, bundled inside the binary
 ```
 
 `b4n1-boost demo` エンジンが実行される場所でエンジン独自のベンチマークを実行し、
-測定したばかりの結果を出力します。保存された数値、投影、ネットワークはありません。
-過去のフレームワークごとの乗数が推定値としてラベル付けされて出力されます。
+測定したばかりの結果を出力します。保存された数値、予測、ネットワークはありません。
+過去のフレームワークごとの乗数は推定値としてラベル付けされて出力されます。
 そのような。
 
 渡せるファイルの方がいいですか? `bash scripts/build-demo-bundle.sh` （または
@@ -119,7 +123,7 @@ b4n1-boost docs --list   # the manual, bundled inside the binary
 ピッチ、完全なマニュアル、バイナリ、および 1 つのコマンドを含む ZIP
 `demo.sh`。
 
-### 共有コア (Python、Node.js、Java、.NET)
+### 共有コア (Python、 Node.js、 Java、 .NET)
 
 レスポンス キャッシュ、ブルーム フィルター、サーキット ブレーカー - 同じネイティブ プリミティブ
 これら 4 つの SDK です。 4 つすべてで契約テスト済み。
@@ -138,7 +142,7 @@ const breaker = new CircuitBreaker(5, 2, 30);               // threshold, succes
 if (!breaker.allows()) return fallback();
 ```
 
-**。ネット**
+**.NET**
 ```csharp
 using B4N1.Boost;
 
@@ -161,7 +165,7 @@ try (NativeResponseCache cache = new NativeResponseCache(8)) {
 }
 ```
 
-**パイソン**
+**Python**
 ```python
 from b4n1_boost import ResponseCache
 
@@ -180,7 +184,7 @@ const back = boost.decompressZstd(zstd);
 const min  = boost.minifyHtml(html);
 ```
 
-**。ネット**
+**.NET**
 ```csharp
 var zstd = NativeBoost.CompressZstd(payload);
 ```
@@ -190,7 +194,7 @@ var zstd = NativeBoost.CompressZstd(payload);
 byte[] zstd = Boost.compressZstd(data, 3);
 ```
 
-**ルビー**
+**Ruby**
 ```ruby
 require 'boost'
 
@@ -208,7 +212,7 @@ $min  = Boost::minifyHtml($html);
 $ok   = Boost::isJsonValid($body);
 ```
 
-**行く**
+**Go**
 ```go
 import boost "github.com/B4N1-com/b4n1-boost/sdks/go"
 
@@ -217,7 +221,7 @@ min := boost.MinifyHTML(html)
 ok := boost.IsJSONValid(body)
 ```
 
-### Express / ASP.NET ミドルウェア
+### Express / ASP.NETミドルウェア
 
 ```javascript
 const express = require('express');
@@ -232,18 +236,18 @@ app.use(boostMiddleware({ minifyHtml: true, gzipLevel: 4 }));
 
 ## 🐍 Python スイート (ミドルウェア + アクセラレータ)
 
-Python パッケージは最も完全なパッケージです。上記のすべてに加えて HTTP
+の Python パッケージは最も完全なものです。上記のすべてに加えて、 HTTP
 ミドルウェア スイートとフレームワーク アクセラレータ。
 
 ```bash
 pip install b4n1-boost
 ```
 
-Linux (x86_64 + aarch64)、macOS (x86_64 + Apple Silicon)、および Windows (x86_64) 用のプリコンパイル済みネイティブ ホイール。コンパイラは必要ありません。
+プリコンパイルされたネイティブ ホイール Linux (x86_64 + aarch64)、 macOS (x86_64 + Apple Silicon)、および Windows (x86_64)。コンパイラは必要ありません。
 
-**サポートされている Python バージョン:** 3.10、3.11、3.12、3.13
+**サポートされています Python バージョン:** 3.10、3.11、3.12、3.13
 
-### ジャンゴ
+### Django
 ```python
 import b4n1_boost
 report = b4n1_boost.install_django()
@@ -260,7 +264,7 @@ app = FastAPI()
 b4n1_boost.install_fastapi(app)
 ```
 
-### フラスコ
+### Flask
 ```python
 from flask import Flask
 import b4n1_boost
@@ -287,7 +291,7 @@ report = b4n1_boost.boost_all()
 
 ## 🔧 特徴
 
-### JSON シリアル化 (stdlib より 3.1 ～ 5.0 倍高速) `json`)
+### JSON シリアル化 (stdlib よりも 3.1 ～ 5.0 倍高速) `json`)
 ```python
 from b4n1_boost import NativeJson, canonicalize_json, validate_json
 
@@ -352,7 +356,7 @@ app.wsgi_app = SecurityHeadersMiddleware(app.wsgi_app)
 # Adds: X-Content-Type-Options, X-Frame-Options, HSTS, X-XSS-Protection, etc.
 ```
 
-### CORS
+### コルス
 ```python
 from b4n1_boost.middleware import CORSMiddleware
 app.wsgi_app = CORSMiddleware(app.wsgi_app, allow_origins=["https://example.com"])
@@ -364,6 +368,35 @@ from b4n1_boost.middleware import HealthCheckMiddleware
 app.wsgi_app = HealthCheckMiddleware(app.wsgi_app, path="/health")
 # GET /health → 200 {"status": "ok"}
 ```
+
+### WebSocket 圧縮 (RFC 7692 permessage-deflate)
+```python
+from b4n1_boost import WebSocketCompressionMiddleware
+
+# ASGI (FastAPI / Starlette): wrap the app
+app = WebSocketCompressionMiddleware(app, enabled=True)
+```
+クライアントが次の場合にのみ、しきい値を超えるテキストおよびバイナリ フレームを圧縮します。
+オファー `permessage-deflate`。栄誉 `server_max_window_bits` そして
+`server_no_context_takeover`;制御フレームを圧縮しません (クローズ/ピン/ポン)
+そして小さなフレームには決して触れないでください。圧縮が失敗した場合、メッセージは配信されます
+落とすのではなく生で。で切り替えます `B4N1_BOOST_WS=false`。
+
+### メトリクス (Prometheus / OpenTelemetry)
+```python
+from b4n1_boost import MetricsExporter
+from b4n1_boost.middleware import metrics
+
+exporter = MetricsExporter(metrics)          # or MetricsExporter(metrics, "otel")
+app.wsgi_app = exporter.wsgi_app(environ)    # mount at /metrics
+# ASGI: app.mount("/metrics", exporter.asgi_app)
+```
+`GET /metrics` Prometheus テキスト形式を返します。 `GET /metrics?format=otel`
+を返します JSON スナップショット。暴露する `total_compressions`、 `total_bytes_in`、
+`total_bytes_out`、 `compression_ratio`、 `space_saved_pct` そして
+`compressions_by_algorithm{algorithm=...}`。ラベル セットは閉じられています -
+予期せぬアルゴリズムが組み込まれる `other`、そのため、トラフィックがシリーズを増やすことができません
+カウント。
 
 ### キャッシュ層
 ```python
@@ -399,7 +432,7 @@ class MySerializer(FastSerializerMixin, serializers.ModelSerializer):
         fields = ["id", "name"]
 ```
 
-### JWT 検証
+### JWTの検証
 ```python
 from b4n1_boost.advanced import validate_jwt
 
@@ -484,17 +517,17 @@ report = b4n1_boost.run_benchmarks(iterations=100_000)
 - PyPI: https://pypi.org/project/b4n1-boost
 - npm: https://www.npmjs.com/package/b4n1-boost
 - NuGet: https://www.nuget.org/packages/B4N1.Boost
-- Maven セントラル: https://central.sonatype.com/artifact/com.b4n1/boost
+- Maven 中央: https://central.sonatype.com/artifact/com.b4n1/boost
 - RubyGems: https://rubygems.org/gems/b4n1-boost
-- パッケージ担当者: https://packagist.org/packages/b4n1/boost
-- 行く： https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go
+- Packagist: https://packagist.org/packages/b4n1/boost
+- Go: https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go
 - リポジトリ: https://github.com/B4N1-com/b4n1-boost
 - ライセンス: https://b4n1.com/licensing または `b4n1@b4n1.com`
-- 変更履歴: [docs/src/versions.md](docs/src/versions.md)
+- リリース履歴: [docs/src/versions.md]](../docs/src/versions.md)
 
 ---
 
-## 📄 ライセンス
+## 📄ライセンス
 
 **ビジネス ソース ライセンス 1.1 (`BUSL-1.1`)** — これは SPDX ID ではないことに注意してください。 `BSL-1.1`を意味します。 Boost Software License。
 
@@ -502,8 +535,9 @@ report = b4n1_boost.run_benchmarks(iterations=100_000)
 - **10 万ドル以上の組織、政府機関、公共入札には **商用ライセンス**が必要です。
 - **日付変更**後 (4 年) → **Apache License 2.0**。
 
-「ライセンス」を参照してください。](LICENSE) 全文については。
+「ライセンス」を参照してください。](../LICENSE) 全文については。
 
 ---
 
-_b4n1-boost: ポリグロット アクセラレータ。 1 つのネイティブ コア、7 つの SDK。 JSON は 3 ～ 5 倍高速になります。圧縮は gzip レベル 4 よりも最大 21 倍高速です。ミドルウェアは透過的です。 ❤️ で構築 B4N1._
+_b4n1-boost: ポリグロット アクセラレータ。 1 つのネイティブ コア、7 つの SDK。 JSON 3 ～ 5 倍高速になります。圧縮は gzip レベル 4 よりも最大 21 倍高速です。ミドルウェアは透過的です。 ❤️ で構築 B4N1._
+

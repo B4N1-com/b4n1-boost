@@ -1,28 +1,28 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/B4N1-com/b4n1-boost/master/docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
+  <img src="docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
 </p>
 
 <div align="center">
 
 # 📦 b4n1-boost
 
-[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
+**Ускоритель-полиглот. Одно собственное ядро, семь SDK — Python, Node.js, Ruby, PHP, Java, .NET и Go. JSON в 3–5 раз быстрее, сжатие примерно в 21 раз быстрее (по измерениям), кэш ответов, фильтр Блума и автоматический выключатель в каждом ядре SDK.**
 
-**Ускоритель-полиглот. Одно собственное ядро, семь SDK — Python, Node.js, Ruby, PHP, Java, .NET и Go. JSON В 3–5 раз быстрее, сжатие примерно в 21 раз быстрее (по измерениям), кэш ответов, фильтр Блума и автоматический выключатель в каждом ядре SDK.**
-
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
-[![PyPI](https://img.shields.io/pypi/v/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+[![Docs](https://img.shields.io/badge/docs-mdBook-blue)](https://b4n1-com.github.io/b4n1-boost/)
+[![PyPI](https://badge.fury.io/py/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
+[![Python versions](https://img.shields.io/pypi/pyversions/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-boost.svg)](https://pepy.tech/project/b4n1-boost)
 [![npm](https://img.shields.io/npm/v/b4n1-boost.svg)](https://www.npmjs.com/package/b4n1-boost)
 [![npm downloads](https://img.shields.io/npm/dm/b4n1-boost.svg)](https://www.npmjs.com/package/b4n1-boost)
-[![NuGet](https://img.shields.io/nuget/v/B4n1.Boost.svg)](https://www.nuget.org/packages/B4n1.Boost)
-[![NuGet downloads](https://img.shields.io/nuget/dt/B4n1.Boost.svg)](https://www.nuget.org/packages/B4n1.Boost)
+[![NuGet](https://img.shields.io/nuget/v/B4N1.Boost.svg)](https://www.nuget.org/packages/B4N1.Boost)
+[![NuGet downloads](https://img.shields.io/nuget/dt/B4N1.Boost.svg)](https://www.nuget.org/packages/B4N1.Boost)
+[![Maven Central](https://img.shields.io/maven-central/v/com.b4n1/boost.svg)](https://central.sonatype.com/artifact/com.b4n1/boost)
 [![RubyGems](https://img.shields.io/gem/v/b4n1-boost.svg)](https://rubygems.org/gems/b4n1-boost)
 [![Packagist](https://img.shields.io/packagist/v/b4n1/boost.svg)](https://packagist.org/packages/b4n1/boost)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-boost/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go)
-
-**SDK языки:** Python · JavaScript · Java · C# · Ruby · PHP · Go · [b4n1язык](https://b4n1.com/en/products/lang/) — тонкие обертки над одним родным ядром, плюс b4n1lang, наш собственный компилируемый язык для вызова B4N1 возможности напрямую.
+[![Tests](https://img.shields.io/badge/tests-1253%20passing-brightgreen)](https://pypi.org/project/b4n1-boost/)
 
 > 📚 **Полное руководство (установка, промежуточное ПО, ускорители, производительность):**
 > **[https://b4n1-com.github.io/b4n1-boost/](https://b4n1-com.github.io/b4n1-boost/)**
@@ -33,9 +33,9 @@
 
 | Платформа | Архитектуры |
 |----------|---------------|
-| **Linux** | x86_64, аарх64 |
+| **Линукс** | x86_64, аарх64 |
 | **macOS** | x86_64, Arm64 (Apple Silicon) |
-| **Windows** | x86_64 |
+| **Окна** | x86_64 |
 
 **Предварительно скомпилированные двоичные файлы для каждой платформы и каждого языка** — компилятор не требуется, работает «из коробки».
 
@@ -45,45 +45,45 @@
 
 | Реестр | Язык | Упаковка | Команда |
 |----------|----------|---------|---------|
-| **PyPI** | Python 3.10+ | `b4n1-boost` | `pip install b4n1-boost` |
-| **npm** | Node.js | `b4n1-boost` | `npm install b4n1-boost` |
-| **NuGet** | .NET / C# | `B4N1.Boost` | `dotnet add package B4N1.Boost` |
-| **Maven** | Java / Kotlin | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.4'` (версия 0.6.8 на рассмотрении Maven Центральный) |
-| **RubyGems** | Ruby / Rack | `b4n1-boost` | `gem install b4n1-boost` |
-| **Packagist** | PHP / Laravel | `b4n1/boost` | `composer require b4n1/boost` |
-| **Go** | Go 1.23+ | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
+| **ПиПИ** | Питон 3.10+ | `b4n1-boost` | `pip install b4n1-boost` |
+| **нпм** | Node.js | `b4n1-boost` | `npm install b4n1-boost` |
+| **НюГет** | .NET/С# | `B4N1.Boost` | `dotnet add package B4N1.Boost` |
+| **Мавен** | Ява/Котлин | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.8'` |
+| **РубиДжемс** | Рубин / Стойка | `b4n1-boost` | `gem install b4n1-boost` |
+| **Упаковщик** | PHP/Ларавель | `b4n1/boost` | `composer require b4n1/boost` |
+| **Идти** | Перейти 1.23+ | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
 
 Все семь пакетов содержат **одно и то же собственное ядро** (предварительно скомпилированное, без компилятора).
-нужный).  Python колесо в дополнительном комплекте  HTTP пакет промежуточного программного обеспечения и
- Ruby/PHP/Go пакеты включают в себя собственную библиотеку для своей платформы.
+нужный). Колесо Python дополнительно включает в себя пакет промежуточного программного обеспечения HTTP и
+Пакеты Ruby/PHP/Go включают в себя собственную библиотеку для своей платформы.
 
 ---
 
-**Языки:** [العربية](README.ar.md) · [Немецкий](README.de.md) · [Испанский](README.es.md) · [Французский](README.fr.md) · [हिन्दी](README.hi.md) · [итальянский](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Португальский (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [中文](README.zh-CN.md)
+**Языки:** [العربية](i18n/README.ar.md) · [Немецкий](i18n/README.de.md) · [Испанский](i18n/README.es.md) · [Французский](i18n/README.fr.md) · [हिन्दी](i18n/README.hi.md) · [итальянский](i18n/README.it.md) · [日本語](i18n/README.ja.md) · [한국어](i18n/README.ko.md) · [Португальский (BR)](i18n/README.pt-BR.md) · [Русский](i18n/README.ru.md) · [中文](i18n/README.zh-CN.md)
 
-## 🧩 Что каждый SDK дает тебе
+## 🧩 Что дает вам каждый SDK
 
-| Возможность | Python | Node.js | Java / Kotlin | .NET | Ruby | PHP | Go |
+| Возможность | Питон | Node.js | Ява/Котлин | .СЕТЬ | Руби | PHP | Идти |
 |---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | Кэш ответов (LRU + TTL) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Фильтр Блума | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Автоматический выключатель | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Сжатие Gzip/Zstd | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Минимизация HTML | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| JSON проверка | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| HTTP промежуточное программное обеспечение (сжатие, ETag, CORS, ограничение скорости, заголовки безопасности, распаковка, проверка работоспособности) | ✅ | Выражать | — | АСП.НЕТ | Rack | Laravel | — |
+| Проверка JSON | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Промежуточное ПО HTTP (сжатие, ETag, CORS, ограничение скорости, заголовки безопасности, распаковка, проверка работоспособности) | ✅ | Выражать | — | АСП.НЕТ | Стойка | Ларавел | — |
 | Zstd декомпрессия | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Фоновые задачи (без Redis, без Celery) | ✅ | ✅ | ✅ | ✅ | — | — | — |
 | Компрессия Бротли | ✅ | — | — | — | — | — | — |
 | Минимизация (CSS/JS) + HTML→Markdown | ✅ | — | — | — | — | — | — |
 | JWT-проверка | ✅ | — | — | — | — | — | — |
-| JSON двигатель в 3,1-5,0 раза быстрее | ✅ | — | — | — | — | — | — |
-| Django Ускорители ORM/DRF/SQLAlchemy | ✅ | — | — | — | — | — | — |
+| JSON-движок в 3,1–5,0 раза быстрее | ✅ | — | — | — | — | — | — |
+| Ускорители Django ORM/DRF/SQLAlchemy | ✅ | — | — | — | — | — | — |
 
-Сжатие + минификация + JSON core — это **один и тот же собственный вызов во всех
+Ядро сжатия + минификации + JSON — это **один и тот же собственный вызов во всех
 семь языков** (по одному C-ABI, проверенному по контракту для каждого языка). Кэш, цветение
-фильтр, автоматический выключатель и декомпрессионная система zstd тестируются по контракту во всех
-SDK, Ruby, PHP и Go включено — то же ядро, то же наблюдаемое поведение.
+фильтр и автоматический выключатель протестированы по контракту на Python, Node.js, Java и
+.СЕТЬ; их оболочки Ruby, PHP и Go находятся в планах.
 
 ---
 
@@ -91,21 +91,21 @@ SDK, Ruby, PHP и Go включено — то же ядро, то же набл
 
 | Компонент | Метрика | против стандартной библиотеки |
 |---|---|---|
-| **JSON отвалы** (родной двигатель) | В 3,1-5,0 раз быстрее, чем stdlib `json` | Python поверхность, измерено 21 октября 2026 г. |
+| **Дампы JSON** (собственный движок) | В 3,1-5,0 раз быстрее, чем stdlib `json` | Поверхность Python, измерено 21 октября 2026 г. |
 | **Gzip** (родной) | ~1.0x против stdlib gzip уровня 6 | Полезная нагрузка 1 МБ (родной gzip — уровень 4) |
 | **Зстд** (родной) | ~ в 21 раз быстрее (уровень 1 по сравнению с gzip 4) | Полезная нагрузка 1 МБ |
 | **Бротли** (родной) | Лучшее соотношение, примерно в 1,6 раза медленнее, чем gzip. | Полезная нагрузка 1 МБ |
 | **Сериализатор DRF** | еще не измерен | набор запросов → JSON |
-| **Django ОРМ** | PostgreSQL КОПИЯ | массовая вставка в исходном виде |
+| **Джанго ОРМ** | PostgreSQL КОПИЯ | массовая вставка в исходном виде |
 | **Размер колес** | ~1,4 МБ | родной, компилятор не требуется |
-| **Готов без GIL** | Python 3.13+ | Поддержка свободной потоковой обработки |
-| **Тесты** | 1253 прохождения | Ядро 346+ Python 907, плюс  SDK контрактный пакет ×7 |
+| **Готов без GIL** | Питон 3.13+ | Поддержка свободной потоковой обработки |
+| **Тесты** | 1253 прохождения | Core 346 + Python 907, плюс пакет контрактов SDK ×7 |
 
 ---
 
 ## 🚀 Быстрый старт
 
-### Попробуйте это с помощью одной команды (офлайн, без настройки)
+### Попробуйте одной командой (офлайн, без настройки)
 
 ```bash
 pip install b4n1-boost
@@ -142,7 +142,7 @@ const breaker = new CircuitBreaker(5, 2, 30);               // threshold, succes
 if (!breaker.allows()) return fallback();
 ```
 
-**.NET**
+**.СЕТЬ**
 ```csharp
 using B4N1.Boost;
 
@@ -156,7 +156,7 @@ var breaker = new NativeCircuitBreaker(5, 2, 30);
 if (!breaker.Allows) return Fallback();
 ```
 
-**Java / Kotlin**
+**Ява/Котлин**
 ```java
 import com.b4n1.boost.NativeResponseCache;
 
@@ -165,7 +165,7 @@ try (NativeResponseCache cache = new NativeResponseCache(8)) {
 }
 ```
 
-**Python**
+**Питон**
 ```python
 from b4n1_boost import ResponseCache
 
@@ -173,7 +173,7 @@ cache = ResponseCache(1024, 60)                   # capacity, default TTL (s)
 cache.set("user:1", b'{"id":1}', [], 200)         # key, body, headers, status
 ```
 
-### Компрессионный двигатель
+### Двигатель сжатия
 
 **Node.js**
 ```javascript
@@ -184,17 +184,17 @@ const back = boost.decompressZstd(zstd);
 const min  = boost.minifyHtml(html);
 ```
 
-**.NET**
+**.СЕТЬ**
 ```csharp
 var zstd = NativeBoost.CompressZstd(payload);
 ```
 
-**Java / Kotlin**
+**Ява/Котлин**
 ```java
 byte[] zstd = Boost.compressZstd(data, 3);
 ```
 
-**Ruby**
+**Рубин**
 ```ruby
 require 'boost'
 
@@ -212,7 +212,7 @@ $min  = Boost::minifyHtml($html);
 $ok   = Boost::isJsonValid($body);
 ```
 
-**Go**
+**Идти**
 ```go
 import boost "github.com/B4N1-com/b4n1-boost/sdks/go"
 
@@ -234,20 +234,20 @@ app.use(boostMiddleware({ minifyHtml: true, gzipLevel: 4 }));
 
 ---
 
-## 🐍 Python пакет (промежуточное ПО + ускорители)
+## 🐍 Пакет Python (промежуточное ПО + ускорители)
 
- Python пакет самый полный: все вышеперечисленное, плюс  HTTP
+Пакет Python является наиболее полным: все вышеперечисленное, плюс HTTP
 пакет промежуточного программного обеспечения и ускорители фреймворка.
 
 ```bash
 pip install b4n1-boost
 ```
 
-Предварительно скомпилированные родные колеса для Linux (x86_64 + аарх64), macOS (x86_64 + Apple Silicon) и Windows (х86_64). Компилятор не требуется.
+Предварительно скомпилированные собственные диски для Linux (x86_64 + aarch64), macOS (x86_64 + Apple Silicon) и Windows (x86_64). Компилятор не требуется.
 
-**Поддерживается Python версии:** 3.10, 3.11, 3.12, 3.13
+**Поддерживаемые версии Python:** 3.10, 3.11, 3.12, 3.13.
 
-### Django
+### Джанго
 ```python
 import b4n1_boost
 report = b4n1_boost.install_django()
@@ -255,7 +255,7 @@ report = b4n1_boost.install_django()
 # Report shows: {'framework': 'Django', 'middleware_installed': True, ...}
 ```
 
-### FastAPI
+### ФастAPI
 ```python
 from fastapi import FastAPI
 import b4n1_boost
@@ -264,7 +264,7 @@ app = FastAPI()
 b4n1_boost.install_fastapi(app)
 ```
 
-### Flask
+### Колба
 ```python
 from flask import Flask
 import b4n1_boost
@@ -291,7 +291,7 @@ report = b4n1_boost.boost_all()
 
 ## 🔧 Особенности
 
-### JSON Сериализация (в 3,1–5,0 раза быстрее, чем stdlib) `json`)
+### Сериализация JSON (в 3,1–5,0 раза быстрее, чем в stdlib) `json`)
 ```python
 from b4n1_boost import NativeJson, canonicalize_json, validate_json
 
@@ -325,7 +325,7 @@ compress_static_file("app/static/app.js", algorithm="zstd")
 compress_static_dir("app/static/", algorithm="zstd")
 ```
 
-### Промежуточное программное обеспечение с учетом типа контента
+### Промежуточное ПО с учетом типа контента
 ```python
 from b4n1_boost.middleware import B4N1BoostCompressionMiddleware
 
@@ -369,35 +369,6 @@ app.wsgi_app = HealthCheckMiddleware(app.wsgi_app, path="/health")
 # GET /health → 200 {"status": "ok"}
 ```
 
-### Сжатие WebSocket (RFC 7692 permessage-deflate)
-```python
-from b4n1_boost import WebSocketCompressionMiddleware
-
-# ASGI (FastAPI / Starlette): wrap the app
-app = WebSocketCompressionMiddleware(app, enabled=True)
-```
-Сжимает текстовые и двоичные кадры выше порогового значения, только если клиент
-предложения `permessage-deflate`. Почести `server_max_window_bits` и
-`server_no_context_takeover`; никогда не сжимает управляющие кадры (закрытие/пинг/понг)
-и никогда не трогает маленькие рамки. Если сжатие не удалось, сообщение доставляется
-сырой, а не выброшенный. Переключить с помощью `B4N1_BOOST_WS=false`.
-
-### Метрики (Прометей/OpenTelemetry)
-```python
-from b4n1_boost import MetricsExporter
-from b4n1_boost.middleware import metrics
-
-exporter = MetricsExporter(metrics)          # or MetricsExporter(metrics, "otel")
-app.wsgi_app = exporter.wsgi_app(environ)    # mount at /metrics
-# ASGI: app.mount("/metrics", exporter.asgi_app)
-```
-`GET /metrics` возвращает текстовый формат Прометея; `GET /metrics?format=otel`
-возвращает JSON снимок. Разоблачает `total_compressions`, `total_bytes_in`,
-`total_bytes_out`, `compression_ratio`, `space_saved_pct` и
-`compressions_by_algorithm{algorithm=...}`. Набор меток закрыт —
-неожиданный алгоритм складывается в `other`, поэтому трафик не может увеличить серию
-считать.
-
 ### Уровень кэша
 ```python
 from b4n1_boost.advanced import ResponseCache
@@ -407,7 +378,7 @@ cache.set("/users", b'{"ok":true}', [], 200)
 body, headers, status = cache.get("/users")
 ```
 
-### Django Ускоритель ОРМ
+### Ускоритель ORM Django
 ```python
 from b4n1_boost.django_accelerator import bulk_insert_native, FastModelMixin
 
@@ -514,16 +485,16 @@ report = b4n1_boost.run_benchmarks(iterations=100_000)
 ## 🔗 Ссылки
 
 - Веб-сайт: https://b4n1.com
-- PyPI: https://pypi.org/project/b4n1-boost
-- npm: https://www.npmjs.com/package/b4n1-boost
-- NuGet: https://www.nuget.org/packages/B4N1.Boost
-- Maven Центральный: https://central.sonatype.com/artifact/com.b4n1/boost
-- RubyGems: https://rubygems.org/gems/b4n1-boost
-- Packagist: https://packagist.org/packages/b4n1/boost
-- Go: https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go
+- ПиПИ: https://pypi.org/project/b4n1-boost
+- НПМ: https://www.npmjs.com/package/b4n1-boost
+- НуГет: https://www.nuget.org/packages/B4N1.Boost
+- Центральный Maven: https://central.sonatype.com/artifact/com.b4n1/boost
+- Рубиновые камни: https://rubygems.org/gems/b4n1-boost
+- Упаковщик: https://packagist.org/packages/b4n1/boost
+- Идти: https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go
 - Репозиторий: https://github.com/B4N1-com/b4n1-boost
 - Лицензирование: https://b4n1.com/licensing или `b4n1@b4n1.com`
-- История выпусков: [docs/src/versions.md](../docs/src/versions.md)
+- Журнал изменений: [docs/src/versions.md](docs/src/versions.md)
 
 ---
 
@@ -535,9 +506,8 @@ report = b4n1_boost.run_benchmarks(iterations=100_000)
 - **Коммерческая лицензия** требуется для организаций стоимостью >= **100 тыс. долларов США**, государственных учреждений и участников публичных торгов.
 - После **Даты изменения** (4 года) → **Лицензия Apache 2.0**.
 
-См. [ЛИЦЕНЗИЯ](../LICENSE) для полного текста.
+См. [ЛИЦЕНЗИЯ](LICENSE) для полного текста.
 
 ---
 
-_b4n1-boost: Акселератор-полиглот. Одно собственное ядро, семь SDK. JSON В 3-5 раз быстрее. Сжатие примерно в 21 раз быстрее, чем при использовании gzip уровня 4. Промежуточное программное обеспечение прозрачно. Создано с ❤️ автором B4N1._
-
+_b4n1-boost: Акселератор-полиглот. Одно собственное ядро, семь SDK. JSON в 3–5 раз быстрее. Сжатие примерно в 21 раз быстрее, чем при использовании gzip уровня 4. Промежуточное программное обеспечение прозрачно. Создано с ❤️ автором B4N1._

@@ -1,28 +1,28 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/B4N1-com/b4n1-boost/master/docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
+  <img src="docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
 </p>
 
 <div align="center">
 
 # 📦 b4n1-boost
 
-[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
+**पॉलीग्लॉट त्वरक। एक देशी कोर, सात एसडीके - पायथन, नोड.जेएस, रूबी, पीएचपी, जावा, .NET और गो। JSON 3-5x तेज़, कम्प्रेशन ~21x तेज़ (मापा गया), रिस्पॉन्स कैश, ब्लूम फ़िल्टर और प्रत्येक कोर SDK में सर्किट ब्रेकर।**
 
-**पॉलीग्लॉट त्वरक। एक देशी कोर, सात एसडीके - Python, Node.js, Ruby, PHP, Java, .NET और Go. JSON 3-5x तेज़, संपीड़न ~21x तेज़ (मापा गया), प्रतिक्रिया कैश, ब्लूम फ़िल्टर और प्रत्येक कोर में सर्किट ब्रेकर SDK.**
-
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
-[![PyPI](https://img.shields.io/pypi/v/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+[![Docs](https://img.shields.io/badge/docs-mdBook-blue)](https://b4n1-com.github.io/b4n1-boost/)
+[![PyPI](https://badge.fury.io/py/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
+[![Python versions](https://img.shields.io/pypi/pyversions/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-boost.svg)](https://pepy.tech/project/b4n1-boost)
 [![npm](https://img.shields.io/npm/v/b4n1-boost.svg)](https://www.npmjs.com/package/b4n1-boost)
 [![npm downloads](https://img.shields.io/npm/dm/b4n1-boost.svg)](https://www.npmjs.com/package/b4n1-boost)
-[![NuGet](https://img.shields.io/nuget/v/B4n1.Boost.svg)](https://www.nuget.org/packages/B4n1.Boost)
-[![NuGet downloads](https://img.shields.io/nuget/dt/B4n1.Boost.svg)](https://www.nuget.org/packages/B4n1.Boost)
+[![NuGet](https://img.shields.io/nuget/v/B4N1.Boost.svg)](https://www.nuget.org/packages/B4N1.Boost)
+[![NuGet downloads](https://img.shields.io/nuget/dt/B4N1.Boost.svg)](https://www.nuget.org/packages/B4N1.Boost)
+[![Maven Central](https://img.shields.io/maven-central/v/com.b4n1/boost.svg)](https://central.sonatype.com/artifact/com.b4n1/boost)
 [![RubyGems](https://img.shields.io/gem/v/b4n1-boost.svg)](https://rubygems.org/gems/b4n1-boost)
 [![Packagist](https://img.shields.io/packagist/v/b4n1/boost.svg)](https://packagist.org/packages/b4n1/boost)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-boost/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go)
-
-**SDK भाषाएँ:** Python · JavaScript · Java · C# · Ruby · PHP · Go · [b4n1लैंग](https://b4n1.com/en/products/lang/) - एक देशी कोर पर पतले आवरण, साथ ही b4n1लैंग, कॉलिंग के लिए हमारी अपनी संकलित भाषा B4N1 क्षमताएं सीधे।
+[![Tests](https://img.shields.io/badge/tests-1253%20passing-brightgreen)](https://pypi.org/project/b4n1-boost/)
 
 > 📚 **पूर्ण मैनुअल (इंस्टॉलेशन, मिडलवेयर, एक्सेलेरेटर, प्रदर्शन):**
 > **[https://b4n1-com.github.io/b4n1-boost/](https://b4n1-com.github.io/b4n1-boost/)**
@@ -33,9 +33,9 @@
 
 | प्लैटफ़ॉर्म | वास्तुकला |
 |----------|---------------|
-| **Linux** | x86_64, आर्क64 |
-| **macOS** | x86_64, आर्म64 (एप्पल सिलिकॉन) |
-| **Windows** | x86_64 |
+| **लिनक्स** | x86_64, आर्क64 |
+| **मैक ओएस** | x86_64, आर्म64 (एप्पल सिलिकॉन) |
+| **विंडोज़** | x86_64 |
 
 **प्रत्येक प्लेटफ़ॉर्म और प्रत्येक भाषा के लिए पूर्व-संकलित बायनेरिज़** - किसी कंपाइलर की आवश्यकता नहीं है, बॉक्स से बाहर काम करता है।
 
@@ -45,33 +45,33 @@
 
 | रजिस्ट्री | भाषा | पैकेट | आज्ञा |
 |----------|----------|---------|---------|
-| **PyPI** | Python 3.10+ | `b4n1-boost` | `pip install b4n1-boost` |
-| **npm** | Node.js | `b4n1-boost` | `npm install b4n1-boost` |
-| **NuGet** | .NET / C# | `B4N1.Boost` | `dotnet add package B4N1.Boost` |
-| **Maven** | Java / Kotlin | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.4'` (0.6.8 पर लंबित है Maven सेंट्रल) |
-| **RubyGems** | Ruby / Rack | `b4n1-boost` | `gem install b4n1-boost` |
-| **Packagist** | PHP / Laravel | `b4n1/boost` | `composer require b4n1/boost` |
-| **Go** | Go 1.23+ | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
+| **पीईपीआई** | पायथन 3.10+ | `b4n1-boost` | `pip install b4n1-boost` |
+| **एनपीएम** | नोड.जे.एस | `b4n1-boost` | `npm install b4n1-boost` |
+| **न्यूगेट** | .नेट/सी# | `B4N1.Boost` | `dotnet add package B4N1.Boost` |
+| **मेवेन** | जावा/कोटलिन | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.8'` |
+| **रूबीजेम्स** | रूबी/रैक | `b4n1-boost` | `gem install b4n1-boost` |
+| **पैकेजिस्ट** | पीएचपी/लारवेल | `b4n1/boost` | `composer require b4n1/boost` |
+| **जाना** | 1.23+ जाओ | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
 
 सभी सात पैकेज **समान मूल कोर** (पूर्व-संकलित, कोई कंपाइलर नहीं) शिप करते हैं
-आवश्यकता है)।  Python पहिया अतिरिक्त रूप से बंडल करता है  HTTP मिडलवेयर सुइट, और
- Ruby/PHP/Go पैकेज अपने प्लेटफ़ॉर्म के लिए मूल lib को बंडल करते हैं।
+आवश्यकता है)। पायथन व्हील अतिरिक्त रूप से HTTP मिडलवेयर सुइट को बंडल करता है, और
+रूबी/पीएचपी/गो पैकेज अपने प्लेटफॉर्म के लिए नेटिव लिब को बंडल करते हैं।
 
 ---
 
-**भाषाएँ:** [العربية](README.ar.md) · [जर्मन](README.de.md) · [स्पेनॉल](README.es.md) · [फ्रांसीसी](README.fr.md) · [हिन्दी](README.hi.md) · [इतालवी](README.it.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [पुर्तगाली (बीआर)](README.pt-BR.md) · [Русский](README.ru.md) · [中文](README.zh-CN.md)
+**भाषाएँ:** [العربية](i18n/README.ar.md) · [जर्मन](i18n/README.de.md) · [स्पेनॉल](i18n/README.es.md) · [फ्रांसीसी](i18n/README.fr.md) · [हिन्दी](i18n/README.hi.md) · [इतालवी](i18n/README.it.md) · [日本語](i18n/README.ja.md) · [한국어](i18n/README.ko.md) · [पुर्तगाली (बीआर)](i18n/README.pt-BR.md) · [Русский](i18n/README.ru.md) · [中文](i18n/README.zh-CN.md)
 
-## 🧩प्रत्येक क्या SDK आप को देंगे
+## 🧩 प्रत्येक SDK आपको क्या देता है
 
-| क्षमता | Python | Node.js | Java / Kotlin | .NET | Ruby | PHP | Go |
+| क्षमता | अजगर | नोड.जे.एस | जावा/कोटलिन | ।जाल | रूबी | पीएचपी | जाना |
 |---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | प्रतिक्रिया कैश (एलआरयू + टीटीएल) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | ब्लूम फिल्टर | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | परिपथ वियोजक | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Gzip/Zstd संपीड़न | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | HTML लघुकरण | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| JSON मान्यकरण | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| HTTP मिडलवेयर (संपीड़न, ईटैग, सीओआरएस, दर सीमा, सुरक्षा हेडर, डीकंप्रेसन, स्वास्थ्य जांच) | ✅ | अभिव्यक्त करना | — | एएसपी.नेट | Rack | Laravel | — |
+| JSON सत्यापन | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| HTTP मिडलवेयर (संपीड़न, ETag, CORS, दर सीमा, सुरक्षा हेडर, डीकंप्रेसन, स्वास्थ्य जांच) | ✅ | अभिव्यक्त करना | — | एएसपी.नेट | रैक | laravel | — |
 | Zstd डीकंप्रेसन | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | पृष्ठभूमि कार्य (कोई रेडिस नहीं, कोई सेलेरी नहीं) | ✅ | ✅ | ✅ | ✅ | — | — | — |
 | ब्रॉटली संपीड़न | ✅ | — | — | — | — | — | — |
@@ -80,32 +80,32 @@
 | JSON इंजन 3.1-5.0x तेज़ | ✅ | — | — | — | — | — | — |
 | Django ORM / DRF / SQLAlchemy त्वरक | ✅ | — | — | — | — | — | — |
 
-संपीड़न + लघुकरण + JSON कोर **सभी में एक ही मूल कॉल है
+कम्प्रेशन + मिनिमिफिकेशन + JSON कोर **सभी में एक ही मूल कॉल है
 सात भाषाएँ** (एक सी-एबीआई, प्रति भाषा अनुबंध-परीक्षणित)। कैश, ब्लूम
-फिल्टर, सर्किट ब्रेकर और जेडएसटीडी डिकंप्रेशन प्रत्येक में अनुबंध-परीक्षण किया जाता है
-SDK, Ruby, PHP और Go सम्मिलित - समान मूल, समान अवलोकन-परीक्षित व्यवहार।
+फ़िल्टर और सर्किट ब्रेकर का पायथन, नोड.जेएस, जावा और में अनुबंध-परीक्षण किया जाता है
+।जाल; उनके रूबी, पीएचपी और गो रैपर रोडमैप पर हैं।
 
 ---
 
-## ⚡ प्रदर्शन एक नज़र में
+## ⚡प्रदर्शन एक नजर में
 
 | अवयव | मीट्रिक | बनाम stdlib |
 |---|---|---|
-| **JSON डंप** (देशी इंजन) | stdlib से 3.1-5.0 गुना तेज `json` | Python सतह, 2026-10-21 मापी गई |
+| **JSON डंप** (देशी इंजन) | stdlib से 3.1-5.0 गुना तेज `json` | पायथन सतह, 2026-10-21 मापी गई |
 | **गज़िप** (मूल) | ~1.0x बनाम stdlib gzip स्तर 6 | 1एमबी पेलोड (देशी जीज़िप लेवल 4 है) |
 | **Zstd** (मूल) | ~21x तेज़ (स्तर 1 बनाम जीज़िप 4) | 1एमबी पेलोड |
 | **ब्रोटली** (मूल) | सर्वोत्तम अनुपात, gzip से ~1.6x धीमा | 1एमबी पेलोड |
 | **डीआरएफ सीरियलाइज़र** | अभी तक मापा नहीं गया | क्वेरीसेट → JSON |
-| **Django ओआरएम** | पोस्टग्रेएसक्यूएल कॉपी | थोक में देशी डालें |
+| **Django ORM** | पोस्टग्रेएसक्यूएल कॉपी | थोक में देशी डालें |
 | **पहिये का आकार** | ~1.4एमबी | मूल, किसी संकलक की आवश्यकता नहीं |
-| **नो-जीआईएल तैयार** | Python 3.13+ | फ्री-थ्रेडिंग समर्थन |
-| **परीक्षण** | 1253 बीत रहा है | कोर 346+ Python 907, प्लस  SDK अनुबंध सुइट ×7 |
+| **नो-जीआईएल तैयार** | पायथन 3.13+ | फ्री-थ्रेडिंग समर्थन |
+| **परीक्षण** | 1253 बीत रहा है | रस्ट 346 (लिब + बिन) + पायथन 907, साथ ही एसडीके अनुबंध सुइट ×7 |
 
 ---
 
 ## 🚀 त्वरित शुरुआत
 
-### इसे एक कमांड में आज़माएँ (ऑफ़लाइन, कोई सेटअप नहीं)
+### इसे एक कमांड में आज़माएं (ऑफ़लाइन, कोई सेटअप नहीं)
 
 ```bash
 pip install b4n1-boost
@@ -123,12 +123,12 @@ b4n1-boost docs --list   # the manual, bundled inside the binary
 पिच के साथ ज़िप, पूर्ण मैनुअल, बाइनरी और एक-कमांड
 `demo.sh`.
 
-### साझा कोर (Python, Node.js, Java, .NET)
+### साझा कोर (पायथन, नोड.जेएस, जावा, .NET)
 
 रिस्पांस कैश, ब्लूम फिल्टर और सर्किट ब्रेकर - वही मूल आदिम
 ये चार एसडीके. चारों में अनुबंध-परीक्षण किया गया।
 
-**Node.js**
+**नोड.जेएस**
 ```javascript
 const { ResponseCache, BloomFilter, CircuitBreaker } = require('b4n1-boost/core.js');
 
@@ -142,7 +142,7 @@ const breaker = new CircuitBreaker(5, 2, 30);               // threshold, succes
 if (!breaker.allows()) return fallback();
 ```
 
-**.NET**
+**।जाल**
 ```csharp
 using B4N1.Boost;
 
@@ -156,7 +156,7 @@ var breaker = new NativeCircuitBreaker(5, 2, 30);
 if (!breaker.Allows) return Fallback();
 ```
 
-**Java / Kotlin**
+**जावा/कोटलिन**
 ```java
 import com.b4n1.boost.NativeResponseCache;
 
@@ -165,7 +165,7 @@ try (NativeResponseCache cache = new NativeResponseCache(8)) {
 }
 ```
 
-**Python**
+**पायथन**
 ```python
 from b4n1_boost import ResponseCache
 
@@ -175,7 +175,7 @@ cache.set("user:1", b'{"id":1}', [], 200)         # key, body, headers, status
 
 ### संपीड़न इंजन
 
-**Node.js**
+**नोड.जेएस**
 ```javascript
 const boost = require('b4n1-boost');
 
@@ -184,17 +184,17 @@ const back = boost.decompressZstd(zstd);
 const min  = boost.minifyHtml(html);
 ```
 
-**.NET**
+**।जाल**
 ```csharp
 var zstd = NativeBoost.CompressZstd(payload);
 ```
 
-**Java / Kotlin**
+**जावा/कोटलिन**
 ```java
 byte[] zstd = Boost.compressZstd(data, 3);
 ```
 
-**Ruby**
+**रूबी**
 ```ruby
 require 'boost'
 
@@ -203,7 +203,7 @@ min  = B4N1::Boost.minify_html(html)
 ok   = B4N1::Boost.json_valid?(body)
 ```
 
-**PHP**
+**पीएचपी**
 ```php
 use B4N1\Boost;
 
@@ -212,7 +212,7 @@ $min  = Boost::minifyHtml($html);
 $ok   = Boost::isJsonValid($body);
 ```
 
-**Go**
+**जाना**
 ```go
 import boost "github.com/B4N1-com/b4n1-boost/sdks/go"
 
@@ -221,7 +221,7 @@ min := boost.MinifyHTML(html)
 ok := boost.IsJSONValid(body)
 ```
 
-### एक्सप्रेस/ASP.NET मिडलवेयर
+### एक्सप्रेस/एएसपी.नेट मिडलवेयर
 
 ```javascript
 const express = require('express');
@@ -234,20 +234,20 @@ app.use(boostMiddleware({ minifyHtml: true, gzipLevel: 4 }));
 
 ---
 
-## 🐍 Python सुइट (मिडलवेयर + एक्सेलेरेटर)
+## 🐍 पायथन सुइट (मिडलवेयर + एक्सेलेरेटर)
 
- Python पैकेज सबसे संपूर्ण है: ऊपर दी गई सभी चीज़ें, साथ ही  HTTP
+पायथन पैकेज सबसे पूर्ण है: उपरोक्त सभी चीजें, साथ ही HTTP
 मिडलवेयर सुइट और फ्रेमवर्क एक्सेलेरेटर।
 
 ```bash
 pip install b4n1-boost
 ```
 
-के लिए पूर्व संकलित देशी पहिये Linux (x86_64 + आर्क64), macOS (x86_64 + एप्पल सिलिकॉन), और Windows (x86_64). किसी कंपाइलर की आवश्यकता नहीं है.
+Linux (x86_64 + aarch64), macOS (x86_64 + Apple सिलिकॉन), और Windows (x86_64) के लिए पूर्व-संकलित देशी पहिये। किसी कंपाइलर की आवश्यकता नहीं है.
 
-**का समर्थन किया Python संस्करण:** 3.10, 3.11, 3.12, 3.13
+**समर्थित पायथन संस्करण:** 3.10, 3.11, 3.12, 3.13
 
-### Django
+### जैंगो
 ```python
 import b4n1_boost
 report = b4n1_boost.install_django()
@@ -255,7 +255,7 @@ report = b4n1_boost.install_django()
 # Report shows: {'framework': 'Django', 'middleware_installed': True, ...}
 ```
 
-### FastAPI
+### फास्टएपीआई
 ```python
 from fastapi import FastAPI
 import b4n1_boost
@@ -264,7 +264,7 @@ app = FastAPI()
 b4n1_boost.install_fastapi(app)
 ```
 
-### Flask
+### कुप्पी
 ```python
 from flask import Flask
 import b4n1_boost
@@ -273,7 +273,7 @@ app = Flask(__name__)
 b4n1_boost.install_flask(app)
 ```
 
-### ऑटो का पता लगाने
+### स्वत: पता लगाना
 ```python
 import b4n1_boost
 b4n1_boost.autoboost()  # Detects Django/FastAPI/Flask automatically
@@ -291,7 +291,7 @@ report = b4n1_boost.boost_all()
 
 ## 🔧 विशेषताएँ
 
-### JSON क्रमबद्धता (stdlib से 3.1-5.0 गुना तेज)। `json`)
+### JSON क्रमांकन (stdlib से 3.1-5.0x तेज़ `json`)
 ```python
 from b4n1_boost import NativeJson, canonicalize_json, validate_json
 
@@ -356,7 +356,7 @@ app.wsgi_app = SecurityHeadersMiddleware(app.wsgi_app)
 # Adds: X-Content-Type-Options, X-Frame-Options, HSTS, X-XSS-Protection, etc.
 ```
 
-### CORS
+### कॉर्स
 ```python
 from b4n1_boost.middleware import CORSMiddleware
 app.wsgi_app = CORSMiddleware(app.wsgi_app, allow_origins=["https://example.com"])
@@ -369,35 +369,6 @@ app.wsgi_app = HealthCheckMiddleware(app.wsgi_app, path="/health")
 # GET /health → 200 {"status": "ok"}
 ```
 
-### वेबसॉकेट संपीड़न (आरएफसी 7692 परमेसेज-डिफ्लेट)
-```python
-from b4n1_boost import WebSocketCompressionMiddleware
-
-# ASGI (FastAPI / Starlette): wrap the app
-app = WebSocketCompressionMiddleware(app, enabled=True)
-```
-टेक्स्ट और बाइनरी फ़्रेम को एक सीमा से ऊपर संपीड़ित करता है, केवल तभी जब क्लाइंट
-ऑफर `permessage-deflate`. सम्मान `server_max_window_bits` और
-`server_no_context_takeover`; नियंत्रण फ़्रेम को कभी संपीड़ित न करें (बंद/पिंग/पोंग)
-और कभी भी छोटे फ़्रेमों को नहीं छूता। यदि संपीड़न विफल हो जाता है, तो संदेश वितरित हो जाता है
-गिराने के बजाय कच्चा। के साथ टॉगल करें `B4N1_BOOST_WS=false`.
-
-### मेट्रिक्स (प्रोमेथियस/ओपनटेलीमेट्री)
-```python
-from b4n1_boost import MetricsExporter
-from b4n1_boost.middleware import metrics
-
-exporter = MetricsExporter(metrics)          # or MetricsExporter(metrics, "otel")
-app.wsgi_app = exporter.wsgi_app(environ)    # mount at /metrics
-# ASGI: app.mount("/metrics", exporter.asgi_app)
-```
-`GET /metrics` प्रोमेथियस पाठ प्रारूप लौटाता है; `GET /metrics?format=otel`
-रिटर्न ए JSON स्नैपशॉट. उजागर `total_compressions`, `total_bytes_in`,
-`total_bytes_out`, `compression_ratio`, `space_saved_pct` और
-`compressions_by_algorithm{algorithm=...}`. लेबल सेट बंद है - a
-अप्रत्याशित एल्गोरिथ्म में बदल जाता है `other`, इसलिए ट्रैफ़िक श्रृंखला को नहीं बढ़ा सकता
-गिनती करना।
-
 ### कैश परत
 ```python
 from b4n1_boost.advanced import ResponseCache
@@ -407,7 +378,7 @@ cache.set("/users", b'{"ok":true}', [], 200)
 body, headers, status = cache.get("/users")
 ```
 
-### Django ओआरएम त्वरक
+### Django ORM त्वरक
 ```python
 from b4n1_boost.django_accelerator import bulk_insert_native, FastModelMixin
 
@@ -418,7 +389,7 @@ bulk_insert_native(MyModel, [
 ])
 ```
 
-### डीआरएफ सीरियलाइज़र त्वरक
+### डीआरएफ सीरियलाइज़र एक्सेलेरेटर
 ```python
 from b4n1_boost.drf_accelerator import fast_serialize, FastSerializerMixin
 
@@ -440,7 +411,7 @@ from b4n1_boost.advanced import validate_jwt
 payload = validate_jwt(token, secret="my-secret", algorithm="HS256")
 ```
 
-### एचटीएमएल/सीएसएस/जेएस न्यूनतमकरण
+### HTML/CSS/JS न्यूनतमकरण
 ```python
 from b4n1_boost.advanced import minify_html, minify_css, minify_js
 
@@ -455,7 +426,7 @@ markdown = html_to_markdown("<h1>Title</h1><p>Content with <b>bold</b></p>")
 # → "# Title\n\nContent with **bold**"
 ```
 
-### टेलीमेटरी
+### टेलीमेट्री
 ```python
 from b4n1_boost import (
     telemetry_init,
@@ -514,20 +485,20 @@ report = b4n1_boost.run_benchmarks(iterations=100_000)
 ## 🔗लिंक
 
 - वेबसाइट: https://b4n1.com
-- PyPI: https://pypi.org/project/b4n1-boost
-- npm: https://www.npmjs.com/package/b4n1-boost
-- NuGet: https://www.nuget.org/packages/B4N1.Boost
-- Maven केंद्रीय: https://central.sonatype.com/artifact/com.b4n1/boost
-- RubyGems: https://rubygems.org/gems/b4n1-boost
-- Packagist: https://packagist.org/packages/b4n1/boost
-- Go: https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go
+- पीईपीआई: https://pypi.org/project/b4n1-boost
+- एनपीएम: https://www.npmjs.com/package/b4n1-boost
+- नुगेट: https://www.nuget.org/packages/B4N1.Boost
+- मावेन सेंट्रल: https://central.sonatype.com/artifact/com.b4n1/boost
+- रूबीजेम्स: https://rubygems.org/gems/b4n1-boost
+- पैकेजिस्ट: https://packagist.org/packages/b4n1/boost
+- जाना: https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go
 - भंडार: https://github.com/B4N1-com/b4n1-boost
 - लाइसेंसिंग: https://b4n1.com/licensing या `b4n1@b4n1.com`
-- रिलीज़ इतिहास: [docs/src/versions.md](../docs/src/versions.md)
+- चेंजलॉग: [docs/src/versions.md](docs/src/versions.md)
 
 ---
 
-## 📄लाइसेंस
+## 📄 लाइसेंस
 
 **बिजनेस सोर्स लाइसेंस 1.1 (`BUSL-1.1`)** — ध्यान दें यह SPDX आईडी *नहीं* है `BSL-1.1`, जो दर्शाता है Boost Software License.
 
@@ -535,9 +506,8 @@ report = b4n1_boost.run_benchmarks(iterations=100_000)
 - **वाणिज्यिक लाइसेंस** संगठनों के लिए आवश्यक है >= **$100K USD**, सरकारी एजेंसियां, और सार्वजनिक बोली।
 - **तिथि परिवर्तन** के बाद (4 वर्ष) → **अपाचे लाइसेंस 2.0**।
 
-देखें [लाइसेंस](../LICENSE) पूर्ण पाठ के लिए.
+देखें [लाइसेंस](LICENSE) पूर्ण पाठ के लिए.
 
 ---
 
-_b4n1-boost: बहुभाषी त्वरक. एक देशी कोर, सात एसडीके। JSON 3-5 गुना तेज. जीज़िप स्तर 4 से संपीड़न ~21x तेज़। मिडलवेयर पारदर्शी। ❤️ द्वारा निर्मित B4N1._
-
+_b4n1-boost: बहुभाषी त्वरक. एक देशी कोर, सात एसडीके। JSON 3-5x तेज़। जीज़िप स्तर 4 से संपीड़न ~21x तेज़। मिडलवेयर पारदर्शी। ❤️ द्वारा निर्मित B4N1._

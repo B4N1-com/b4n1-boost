@@ -1,28 +1,28 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/B4N1-com/b4n1-boost/master/docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
+  <img src="docs/cover.png" alt="B4N1 Boost — More speed. More power. Greater potential." width="100%" />
 </p>
 
 <div align="center">
 
 # 📦 b4n1-boost
 
-[English](../README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (BR)](README.pt-BR.md) · [Русский](README.ru.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh-CN.md)
+**다언어 가속기. 하나의 네이티브 코어, 7개의 SDK(Python, Node.js, Ruby, PHP, Java, .NET, Go). JSON은 3~5배 더 빠르며, 압축은 최대 21배 더 빠릅니다(측정). 모든 코어 SDK에는 응답 캐시, 블룸 필터 및 회로 차단기가 있습니다.**
 
-**다언어 가속기. 하나의 기본 코어, 7개의 SDK — Python, Node.js, Ruby, PHP, Java, .NET 그리고 Go. JSON 3~5배 더 빠름, 압축 ~21배 더 빠름(측정), 모든 코어에 응답 캐시, 블룸 필터 및 회로 차단기 SDK.**
-
-[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](../LICENSE)
-[![PyPI](https://img.shields.io/pypi/v/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
+[![License](https://img.shields.io/badge/license-BUSL--1.1-blue.svg)](LICENSE)
+[![Docs](https://img.shields.io/badge/docs-mdBook-blue)](https://b4n1-com.github.io/b4n1-boost/)
+[![PyPI](https://badge.fury.io/py/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
+[![Python versions](https://img.shields.io/pypi/pyversions/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![PyPI downloads](https://img.shields.io/pypi/dm/b4n1-boost.svg)](https://pypi.org/project/b4n1-boost/)
 [![Pepy downloads](https://img.shields.io/pepy/dt/b4n1-boost.svg)](https://pepy.tech/project/b4n1-boost)
 [![npm](https://img.shields.io/npm/v/b4n1-boost.svg)](https://www.npmjs.com/package/b4n1-boost)
 [![npm downloads](https://img.shields.io/npm/dm/b4n1-boost.svg)](https://www.npmjs.com/package/b4n1-boost)
-[![NuGet](https://img.shields.io/nuget/v/B4n1.Boost.svg)](https://www.nuget.org/packages/B4n1.Boost)
-[![NuGet downloads](https://img.shields.io/nuget/dt/B4n1.Boost.svg)](https://www.nuget.org/packages/B4n1.Boost)
+[![NuGet](https://img.shields.io/nuget/v/B4N1.Boost.svg)](https://www.nuget.org/packages/B4N1.Boost)
+[![NuGet downloads](https://img.shields.io/nuget/dt/B4N1.Boost.svg)](https://www.nuget.org/packages/B4N1.Boost)
+[![Maven Central](https://img.shields.io/maven-central/v/com.b4n1/boost.svg)](https://central.sonatype.com/artifact/com.b4n1/boost)
 [![RubyGems](https://img.shields.io/gem/v/b4n1-boost.svg)](https://rubygems.org/gems/b4n1-boost)
 [![Packagist](https://img.shields.io/packagist/v/b4n1/boost.svg)](https://packagist.org/packages/b4n1/boost)
 [![Go Reference](https://pkg.go.dev/badge/github.com/B4N1-com/b4n1-boost/sdks/go.svg)](https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go)
-
-**SDK 언어:** Python · JavaScript · Java · C# · Ruby · PHP · Go · [b4n1랭](https://b4n1.com/en/products/lang/) — 하나의 기본 코어에 대한 얇은 래퍼 b4n1lang, 호출을 위해 우리가 직접 컴파일한 언어 B4N1 직접적으로 능력을 발휘합니다.
+[![Tests](https://img.shields.io/badge/tests-1253%20passing-brightgreen)](https://pypi.org/project/b4n1-boost/)
 
 > 📚 **전체 매뉴얼(설치, 미들웨어, 가속기, 성능):**
 > **[https://b4n1-com.github.io/b4n1-boost/](https://b4n1-com.github.io/b4n1-boost/)**
@@ -33,9 +33,9 @@
 
 | 플랫폼 | 아키텍처 |
 |----------|---------------|
-| **Linux** | x86_64, aarch64 |
-| **macOS** | x86_64, arm64(애플 실리콘) |
-| **Windows** | x86_64 |
+| **리눅스** | x86_64, aarch64 |
+| **맥OS** | x86_64, arm64(애플 실리콘) |
+| **창** | x86_64 |
 
 **모든 플랫폼과 모든 언어에 대해 사전 컴파일된 바이너리** — 컴파일러가 필요하지 않으며 즉시 작동합니다.
 
@@ -45,61 +45,61 @@
 
 | 기재 | 언어 | 패키지 | 명령 |
 |----------|----------|---------|---------|
-| **PyPI** | Python 3.10+ | `b4n1-boost` | `pip install b4n1-boost` |
+| **PyPI** | 파이썬 3.10+ | `b4n1-boost` | `pip install b4n1-boost` |
 | **npm** | Node.js | `b4n1-boost` | `npm install b4n1-boost` |
-| **NuGet** | .NET / C# | `B4N1.Boost` | `dotnet add package B4N1.Boost` |
-| **Maven** | Java / Kotlin | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.4'` (0.6.8 보류 중 Maven 본부) |
-| **RubyGems** | Ruby / Rack | `b4n1-boost` | `gem install b4n1-boost` |
-| **Packagist** | PHP / Laravel | `b4n1/boost` | `composer require b4n1/boost` |
-| **Go** | Go 1.23+ | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
+| **누겟** | .NET/C# | `B4N1.Boost` | `dotnet add package B4N1.Boost` |
+| **메이븐** | 자바/코틀린 | `com.b4n1:boost` | `implementation 'com.b4n1:boost:0.6.8'` |
+| **RubyGems** | 루비 / 랙 | `b4n1-boost` | `gem install b4n1-boost` |
+| **패키지 담당자** | PHP/라라벨 | `b4n1/boost` | `composer require b4n1/boost` |
+| **가다** | 1.23+로 이동 | `b4n1-boost/sdks/go` | `go get github.com/B4N1-com/b4n1-boost/sdks/go` |
 
 7개 패키지 모두 **동일한 기본 코어**(사전 컴파일됨, 컴파일러 없음)를 제공합니다.
-필요). 그만큼 Python 휠은 추가로 번들로 제공됩니다. HTTP 미들웨어 제품군 및
-그만큼 Ruby/PHP/Go 패키지는 해당 플랫폼에 맞는 기본 lib를 번들로 제공합니다.
+필요). Python 휠은 추가로 HTTP 미들웨어 제품군을 번들로 제공합니다.
+Ruby/PHP/Go 패키지는 해당 플랫폼에 맞는 기본 lib를 번들로 제공합니다.
 
 ---
 
-**언어:** [العربية](README.ar.md) · [독일어](README.de.md) · [스페인어](README.es.md) · [프랑스](README.fr.md) · [힌디어](README.hi.md) · [이탈리아노](README.it.md) · [일본어](README.ja.md) · [한국어](README.ko.md) · [포르투갈어(BR)](README.pt-BR.md) · [Русский](README.ru.md) · [중국어](README.zh-CN.md)
+**언어:** [العربية](i18n/README.ar.md) · [독일어](i18n/README.de.md) · [스페인어](i18n/README.es.md) · [프랑스](i18n/README.fr.md) · [힌디어](i18n/README.hi.md) · [이탈리아노](i18n/README.it.md) · [일본어](i18n/README.ja.md) · [한국어](i18n/README.ko.md) · [포르투갈어(BR)](i18n/README.pt-BR.md) · [Русский](i18n/README.ru.md) · [중국어](i18n/README.zh-CN.md)
 
-## 🧩 각각 무엇을 SDK 당신에게 준다
+## 🧩 각 SDK가 제공하는 것
 
-| 능력 | Python | Node.js | Java / Kotlin | .NET | Ruby | PHP | Go |
+| 능력 | 파이썬 | Node.js | 자바/코틀린 | .그물 | 루비 | PHP | 가다 |
 |---|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 응답 캐시(LRU + TTL) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 블룸 필터 | — | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 회로 차단기 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Gzip / Zstd 압축 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | HTML 축소 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| JSON 확인 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| HTTP 미들웨어(압축, ETag, CORS, 속도 제한, 보안 헤더, 압축 해제, 상태 확인) | ✅ | 표현하다 | — | ASP.NET | Rack | Laravel | — |
+| JSON 검증 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| HTTP 미들웨어(압축, ETag, CORS, 속도 제한, 보안 헤더, 압축 해제, 상태 확인) | ✅ | 표현하다 | — | ASP.NET | 고문 | 라라벨 | — |
 | Zstd 감압 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 백그라운드 작업(Redis 없음, Celery 없음) | ✅ | ✅ | ✅ | ✅ | — | — | — |
 | Brotli 압축 | ✅ | — | — | — | — | — | — |
 | 축소(CSS/JS) + HTML→마크다운 | ✅ | — | — | — | — | — | — |
 | JWT 검증 | ✅ | — | — | — | — | — | — |
-| JSON 엔진이 3.1~5.0배 더 빨라짐 | ✅ | — | — | — | — | — | — |
-| Django ORM/DRF/SQLAlchemy 가속기 | ✅ | — | — | — | — | — | — |
+| JSON 엔진 3.1~5.0배 더 빠름 | ✅ | — | — | — | — | — | — |
+| Django ORM / DRF / SQLAlchemy 가속기 | ✅ | — | — | — | — | — | — |
 
-압축 + 축소 + JSON 핵심은 **모두 동일한 기본 호출입니다.
+압축 + 축소 + JSON 코어는 **모두 동일한 기본 호출입니다.
 7개 언어**(1개의 C-ABI, 언어별로 계약 테스트 완료). 캐시, 피어나다
-필터, 회로 차단기 및 zstd 압축 해제는 모든 곳에서 계약 테스트를 거쳤습니다.
-SDK, Ruby, PHP 그리고 Go 포함 — 동일한 핵심, 동일한 관찰 가능한 테스트를 거친 동작입니다.
+필터 및 회로 차단기는 Python, Node.js, Java 및
+.그물; Ruby, PHP 및 Go 래퍼가 로드맵에 있습니다.
 
 ---
 
-## ⚡ 성능 요약
+## ⚡ 성능 한눈에 보기
 
 | 요소 | 미터법 | 대 stdlib |
 |---|---|---|
-| **JSON 덤프**(네이티브 엔진) | stdlib보다 3.1-5.0배 빠름 `json` | Python 표면, 측정 2026-10-21 |
+| **JSON 덤프**(네이티브 엔진) | stdlib보다 3.1-5.0배 빠름 `json` | Python 표면, 2026-10-21 측정 |
 | **Gzip**(네이티브) | ~1.0x 대 stdlib gzip 레벨 6 | 1MB 페이로드(기본 gzip은 레벨 4) |
 | **Zstd**(기본) | ~21배 더 빠름(레벨 1 대 gzip 4) | 1MB 페이로드 |
 | **브로틀리**(네이티브) | 최고의 비율, gzip보다 ~1.6배 느림 | 1MB 페이로드 |
 | **DRF 시리얼라이저** | 아직 측정되지 않았습니다 | 쿼리셋 → JSON |
-| **Django 오름** | PostgreSQL 사본 | 대량 삽입 네이티브 |
+| **장고 ORM** | PostgreSQL 사본 | 대량 삽입 네이티브 |
 | **휠 크기** | ~1.4MB | 네이티브, 컴파일러가 필요하지 않음 |
-| **GIL 없음 준비** | Python 3.13+ | 프리스레딩 지원 |
-| **테스트** | 1253 통과 | 코어 346+ Python 907, 플러스 SDK 계약 스위트 ×7 |
+| **GIL 없음 준비** | 파이썬 3.13+ | 프리스레딩 지원 |
+| **테스트** | 1253 통과 | Core 346 + Python 907 및 SDK 계약 제품군 ×7 |
 
 ---
 
@@ -142,7 +142,7 @@ const breaker = new CircuitBreaker(5, 2, 30);               // threshold, succes
 if (!breaker.allows()) return fallback();
 ```
 
-**.NET**
+**.그물**
 ```csharp
 using B4N1.Boost;
 
@@ -156,7 +156,7 @@ var breaker = new NativeCircuitBreaker(5, 2, 30);
 if (!breaker.Allows) return Fallback();
 ```
 
-**Java / Kotlin**
+**자바/코틀린**
 ```java
 import com.b4n1.boost.NativeResponseCache;
 
@@ -165,7 +165,7 @@ try (NativeResponseCache cache = new NativeResponseCache(8)) {
 }
 ```
 
-**Python**
+**파이썬**
 ```python
 from b4n1_boost import ResponseCache
 
@@ -184,17 +184,17 @@ const back = boost.decompressZstd(zstd);
 const min  = boost.minifyHtml(html);
 ```
 
-**.NET**
+**.그물**
 ```csharp
 var zstd = NativeBoost.CompressZstd(payload);
 ```
 
-**Java / Kotlin**
+**자바/코틀린**
 ```java
 byte[] zstd = Boost.compressZstd(data, 3);
 ```
 
-**Ruby**
+**루비**
 ```ruby
 require 'boost'
 
@@ -212,7 +212,7 @@ $min  = Boost::minifyHtml($html);
 $ok   = Boost::isJsonValid($body);
 ```
 
-**Go**
+**가다**
 ```go
 import boost "github.com/B4N1-com/b4n1-boost/sdks/go"
 
@@ -236,18 +236,18 @@ app.use(boostMiddleware({ minifyHtml: true, gzipLevel: 4 }));
 
 ## 🐍 Python 제품군(미들웨어 + 가속기)
 
-그만큼 Python 패키지는 가장 완벽한 패키지입니다. 위의 모든 항목과 HTTP
+Python 패키지는 위의 모든 항목과 HTTP를 포함한 가장 완벽한 패키지입니다.
 미들웨어 제품군 및 프레임워크 가속기.
 
 ```bash
 pip install b4n1-boost
 ```
 
-사전 컴파일된 기본 휠 Linux (x86_64 + aarch64), macOS (x86_64 + Apple Silicon) 및 Windows (x86_64). 컴파일러가 필요하지 않습니다.
+Linux(x86_64 + aarch64), macOS(x86_64 + Apple Silicon) 및 Windows(x86_64)용으로 사전 컴파일된 기본 휠입니다. 컴파일러가 필요하지 않습니다.
 
-**지원됨 Python 버전:** 3.10, 3.11, 3.12, 3.13
+**지원되는 Python 버전:** 3.10, 3.11, 3.12, 3.13
 
-### Django
+### 장고
 ```python
 import b4n1_boost
 report = b4n1_boost.install_django()
@@ -264,7 +264,7 @@ app = FastAPI()
 b4n1_boost.install_fastapi(app)
 ```
 
-### Flask
+### 플라스크
 ```python
 from flask import Flask
 import b4n1_boost
@@ -289,7 +289,7 @@ report = b4n1_boost.boost_all()
 
 ---
 
-## 🔧 특징
+## 🔧 기능
 
 ### JSON 직렬화(stdlib보다 3.1-5.0배 빠름) `json`)
 ```python
@@ -311,7 +311,7 @@ canonicalize_json({"z": 1, "a": 2})  # '{"a":2,"z":1}'
 validate_json('{"valid": true}')  # True
 ```
 
-### 압축(gzip 레벨 4보다 최대 21배 빠름, GIL 없음)
+### 압축(gzip 레벨 4보다 21배 빠름, GIL 없음)
 ```python
 from b4n1_boost import py_compress_zstd, py_compress_gzip, py_compress_brotli
 
@@ -368,35 +368,6 @@ from b4n1_boost.middleware import HealthCheckMiddleware
 app.wsgi_app = HealthCheckMiddleware(app.wsgi_app, path="/health")
 # GET /health → 200 {"status": "ok"}
 ```
-
-### WebSocket 압축(RFC 7692 permessage-deflate)
-```python
-from b4n1_boost import WebSocketCompressionMiddleware
-
-# ASGI (FastAPI / Starlette): wrap the app
-app = WebSocketCompressionMiddleware(app, enabled=True)
-```
-클라이언트가 실행되는 경우에만 임계값을 초과하는 텍스트 및 바이너리 프레임을 압축합니다.
-제안 `permessage-deflate`. 명예 `server_max_window_bits` 그리고
-`server_no_context_takeover`; 제어 프레임을 압축하지 않습니다(닫기/핑/퐁).
-작은 프레임에는 절대 건드리지 마세요. 압축에 실패하면 메시지가 전달됩니다.
-떨어 뜨린 것이 아니라 날 것입니다. 다음으로 전환 `B4N1_BOOST_WS=false`.
-
-### 측정항목(Prometheus/OpenTelemetry)
-```python
-from b4n1_boost import MetricsExporter
-from b4n1_boost.middleware import metrics
-
-exporter = MetricsExporter(metrics)          # or MetricsExporter(metrics, "otel")
-app.wsgi_app = exporter.wsgi_app(environ)    # mount at /metrics
-# ASGI: app.mount("/metrics", exporter.asgi_app)
-```
-`GET /metrics` Prometheus 텍스트 형식을 반환합니다. `GET /metrics?format=otel`
-반환합니다 JSON 스냅 사진. 노출하다 `total_compressions`, `total_bytes_in`,
-`total_bytes_out`, `compression_ratio`, `space_saved_pct` 그리고
-`compressions_by_algorithm{algorithm=...}`. 라벨 세트가 닫혀 있습니다.
-예상치 못한 알고리즘이 접혀 `other`, 따라서 트래픽이 시리즈를 확장할 수 없습니다.
-세다.
 
 ### 캐시 레이어
 ```python
@@ -516,28 +487,27 @@ report = b4n1_boost.run_benchmarks(iterations=100_000)
 - 웹사이트: https://b4n1.com
 - PyPI: https://pypi.org/project/b4n1-boost
 - npm: https://www.npmjs.com/package/b4n1-boost
-- NuGet: https://www.nuget.org/packages/B4N1.Boost
-- Maven 본부: https://central.sonatype.com/artifact/com.b4n1/boost
+- 누겟: https://www.nuget.org/packages/B4N1.Boost
+- 메이븐 센트럴: https://central.sonatype.com/artifact/com.b4n1/boost
 - RubyGems: https://rubygems.org/gems/b4n1-boost
-- Packagist: https://packagist.org/packages/b4n1/boost
-- Go: https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go
+- 포장 담당자: https://packagist.org/packages/b4n1/boost
+- 가다: https://pkg.go.dev/github.com/B4N1-com/b4n1-boost/sdks/go
 - 저장소: https://github.com/B4N1-com/b4n1-boost
 - 라이센스: https://b4n1.com/licensing 또는 `b4n1@b4n1.com`
-- 출시 내역: [docs/src/versions.md](../docs/src/versions.md)
+- 변경 내역: [docs/src/versions.md](docs/src/versions.md)
 
 ---
 
-## 📄 라이선스
+## 📄 라이센스
 
-**비즈니스 소스 라이선스 1.1(`BUSL-1.1`)** — 이것은 SPDX ID가 *아닙니다* `BSL-1.1`, 이는 다음을 나타냅니다. Boost Software License.
+**비즈니스 소스 라이선스 1.1(`BUSL-1.1`)** — 이것은 SPDX ID가 *아닙니다*. `BSL-1.1`, 이는 다음을 나타냅니다. Boost Software License.
 
-- 연간 수익 **$100,000 USD** 미만의 개발, 평가, 테스트, 개인 프로젝트 및 스타트업의 경우 **무료**입니다.
-- **$100K USD** 이상의 조직, 정부 기관 및 공개 입찰에는 **상용 라이센스**가 필요합니다.
+- 연간 수익 **$100,000** 미만인 개발, 평가, 테스트, 개인 프로젝트 및 스타트업의 경우 **무료**입니다.
+- **$100K USD** 이상의 조직, 정부 기관 및 공개 입찰에는 **상업 라이센스**가 필요합니다.
 - **변경일**(4년) 이후 → **Apache License 2.0**.
 
-[라이센스](../LICENSE) 전체 텍스트의 경우.
+[라이센스](LICENSE) 전체 텍스트의 경우.
 
 ---
 
-_b4n1-boost: 다언어 가속기. 하나의 기본 코어, 7개의 SDK. JSON 3~5배 더 빠릅니다. 압축은 gzip 레벨 4보다 최대 21배 빠릅니다. 미들웨어는 투명합니다. ❤️으로 제작됨 B4N1._
-
+_b4n1-boost: 다언어 가속기. 하나의 기본 코어, 7개의 SDK. JSON이 3~5배 더 빠릅니다. 압축은 gzip 레벨 4보다 최대 21배 빠릅니다. 미들웨어는 투명합니다. ❤️으로 제작됨 B4N1._

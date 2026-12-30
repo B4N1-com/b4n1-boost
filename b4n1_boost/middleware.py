@@ -530,11 +530,14 @@ class B4N1BoostCompressionMiddleware:
             captured["exc_info"] = exc_info
 
         chunks = self.app(environ, _capture)
-        # A STREAMED response (the app returns an iterator, not a list):
-        # forward it WITHOUT joining it. Joining would hold the whole body
-        # in memory and delay the first byte until the end - the Django
-        # middleware has always left streamed responses untouched.
-        if not isinstance(chunks, (list, tuple)):
+        # A STREAMED response (the app returns a generator, not a concrete
+        # sequence): forward it WITHOUT joining it. Joining would hold the
+        # whole body in memory and delay the first byte until the end - the
+        # Django middleware has always left streamed responses untouched.
+        # Werkzeug wraps even a complete response in a ClosingIterator, so we
+        # materialise those (they are finite and small) and compress them.
+        import types as _types
+        if isinstance(chunks, _types.GeneratorType):
             return _forward_stream(chunks, captured, start_response)
         try:
             body = b"".join(chunks)

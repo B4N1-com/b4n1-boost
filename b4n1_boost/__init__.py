@@ -431,7 +431,7 @@ def run_benchmarks(iterations: Optional[int] = None) -> dict:
     return {"status": "pure-python-fallback", "native": False}
 
 
-__version__ = "0.6.8"
+__version__ = "0.6.9"
 
 
 # ── Batch JSON API ─────────────────────────────────────────────────────
